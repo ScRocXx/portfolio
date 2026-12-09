@@ -4,20 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sawant Chandra — AI &amp; Software developer</title>
-<meta name="description" content="Sawant Chandra is a second-year IT student at MAIT who learns by building: Take1, PinPointer, an AI traffic system that won the Urban Solutions track at India Innovates 2026, and HackFlow.">
+<meta name="description" content="Sawant Chandra is a second-year IT student at MAIT who designs software and builds it: Take1, PinPointer, an AI traffic system that won the Urban Solutions track at India Innovates 2026, and HackFlow.">
 <meta property="og:title" content="Sawant Chandra">
-<meta property="og:description" content="Second-year IT student who learns by building.">
+<meta property="og:description" content="I explore ideas across product and engineering which teach me something new.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://scrocxx.github.io/portfolio/">
 <meta property="og:image" content="https://scrocxx.github.io/portfolio/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Sawant Chandra, second-year IT student who learns by building">
+<meta property="og:image:alt" content="Sawant Chandra">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cg fill='none' stroke='%23e9e7e1' stroke-width='5.5' stroke-linejoin='round' transform='translate(1.2 0)'%3E%3Cpath d='M30 17H19.5Q14 17 14 22.5V26.5Q14 32 19.5 32H24.5Q30 32 30 37.5V41.5Q30 47 24.5 47H14'/%3E%3Cpath d='M50 17H41.5Q36 17 36 22.5V41.5Q36 47 41.5 47H50'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preload" href="fonts/bsd-900.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:"Big Shoulders Display";font-weight:600;font-display:swap;src:url(fonts/bsd-600.woff2) format("woff2")}
 @font-face{font-family:"Big Shoulders Display";font-weight:800;font-display:swap;src:url(fonts/bsd-800.woff2) format("woff2")}
 @font-face{font-family:"Big Shoulders Display";font-weight:900;font-display:swap;src:url(fonts/bsd-900.woff2) format("woff2")}
 @font-face{font-family:"Hanken Grotesk";font-weight:400;font-display:swap;src:url(fonts/hg-400.woff2) format("woff2")}
@@ -100,7 +99,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 </style>
 <section class="hero wrap" id="top" data-set="hero" data-shape="0" data-op="1" data-x="1">
   <div>
-    <h1 class="disp hn" id="bigname" aria-label="Sawant Chandra"><span><i>Sawant</i></span><span><i>Chandra</i></span></h1>
+    <h1 class="disp hn" id="bigname" aria-label="Sawant Chandra"><span><i>Sawant</i></span> <span><i>Chandra</i></span></h1>
     <div class="hb">
       <p class="lead">I'm a second-year IT student who designs software and builds it. I explore ideas across product and engineering—some become products, some become experiments, and all of them teach me something new.</p>
       <dl class="proof">
@@ -110,7 +109,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
       </dl>
     </div>
   </div>
-  <figure class="pf" id="pf"><img src="img/portrait-cut.webp" alt="Sawant Chandra" width="842" height="1126"></figure>
+  <figure class="pf" id="pf"><img src="img/portrait-cut.webp" srcset="img/portrait-cut-600.webp 600w, img/portrait-cut.webp 842w" sizes="(max-width:759px) 40.4vh, 842px" alt="Sawant Chandra" width="842" height="1126"></figure>
 </section>
 
 <!-- Projects -->
@@ -118,6 +117,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 .pintro{padding-block:clamp(120px,14vw,200px) 10px}
 .pintro h2{font-size:clamp(64px,9vw,140px);margin:0 0 20px}
 .pintro p{color:var(--ash);max-width:46ch;margin:0;font-size:18px}
+.pintro p a{color:var(--bone);text-decoration:none;background:linear-gradient(currentColor 0 0) 0 100%/100% 1px no-repeat;transition:background-size .5s cubic-bezier(.16,1,.3,1)}.pintro p a:hover{background-size:0 1px}
 .scene{min-height:100svh;display:flex;align-items:center;padding-block:clamp(80px,9vw,130px)}
 .sg{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(32px,5vw,84px);align-items:center}
 .scene.flip .sg{grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}.scene.flip .media{order:-1}
@@ -135,6 +135,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 .fb{position:absolute;left:0;right:0;bottom:0;height:2px;background:rgba(233,231,225,.1)}.fb i{display:block;height:100%;background:var(--bone);transform-origin:left;transform:scaleX(0)}
 .fp{position:absolute;right:12px;top:10px;background:rgba(0,0,0,.55);color:var(--bone);border:1px solid var(--line);border-radius:99px;font:600 12.5px "Hanken Grotesk";padding:6px 12px;opacity:0;transition:opacity .3s}
 .film:hover .fp,.fp:focus-visible{opacity:1}
+@media(max-width:759px){.fp{left:50%;right:auto;top:40%;transform:translate(-50%,-50%);font-size:14px;padding:9px 18px}.film .fp,.film:hover .fp{opacity:0}.film.paused .fp,.film.paused:hover .fp,.film .fp:focus-visible{opacity:1}}
 .mark{width:230px;height:230px;margin:0 0 14px -18px}.mark.c{margin:0 auto 18px}.mark.sm{width:190px;height:190px}
 @media(max-width:900px){.facts,.lk{max-width:620px}}
 @media(max-width:759px){.scene{min-height:0;padding-block:52px 20px}.film{aspect-ratio:4/5}}
@@ -142,6 +143,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 </style>
 <section class="pintro wrap" id="projects" data-set="projects" data-shape="0" data-op=".3" data-x="1">
   <h2 class="disp">Things I've built (so far)</h2>
+  <p>Projects worth showing. The rest are on <a href="https://github.com/ScRocXx" target="_blank" rel="noopener" data-c="mid">GitHub</a>.</p>
 </section>
 
 <section class="scene" id="take1" data-set="take1" data-shape="1" data-op="1" data-x="1"><div class="wrap sg">
@@ -254,7 +256,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 .sk:hover button,.sk.has button{color:#55544f}
 .sk button:hover,.sk button:focus-visible,.sk button.on{color:var(--bone);padding-left:14px}
 .tg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 30px;position:sticky;top:110px}
-.tg h4{margin:0 0 10px;font-size:14.5px;font-weight:600;color:var(--ash)}
+.tg h3{margin:0 0 10px;font-size:14.5px;font-weight:600;color:var(--ash)}
 .chips{display:flex;flex-wrap:wrap;gap:7px}
 .chip{padding:6px 12px;border:1px solid var(--line);border-radius:99px;font-size:15px;transition:background .35s,color .35s,border-color .35s,opacity .35s}
 .tg.lit .chip{opacity:.28}.tg.lit .chip.on{opacity:1;background:var(--bone);color:#000;border-color:var(--bone)}
@@ -309,7 +311,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 </style>
 <footer class="ct wrap" id="contact" data-set="storm" data-shape="7" data-op="1" data-x="0">
   <span class="avail"><i></i>Open to freelance and internships</span>
-  <h2 class="disp"><span>Let's cook</span><span>something.</span></h2>
+  <h2 class="disp"><span>Let's cook</span> <span>something.</span></h2>
   <p class="sub">Idea, gig, or a hackathon team one person short? Slide in.</p>
   <div class="mail"><a href="mailto:sawantchandra2410@gmail.com" data-c="mid">sawantchandra2410@gmail.com</a><button class="btn" id="copy" data-c="mid">Copy email</button></div>
   <div class="soc"><a class="btn" href="https://github.com/ScRocXx" target="_blank" rel="noopener" data-c="mid">GitHub</a><a class="btn" href="https://linkedin.com/in/sawant-chandra-610198376" target="_blank" rel="noopener" data-c="mid">LinkedIn</a><a class="btn" href="resume.pdf" target="_blank" rel="noopener" data-c="mid">Résumé</a></div>
@@ -322,7 +324,54 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 </main>
 <div class="toast" id="toast" role="status">Email copied</div>
 
-<script src="lib/three.min.js"></script>
+<link rel="preload" href="lib/three.min.js" as="script" media="(min-width:760px)">
+<script>if(innerWidth>=760)document.write('<script src="lib/three.min.js"><\/script>')</script>
+<script>if(innerWidth<760){
+/* phones: the dots need only a point cloud, so a small renderer stands in for three.js here.
+   It mirrors three r128 exactly: same shader preamble, matrices, blending and clear. */
+window.THREE=(()=>{
+  const t=document.createElement('canvas');if(!(t.getContext('webgl2')||t.getContext('webgl')))return undefined;
+  class BufferAttribute{constructor(a,n){this.array=a;this.itemSize=n;this.version=0}set needsUpdate(v){if(v)this.version++}}
+  class BufferGeometry{constructor(){this.attributes={};this.drawRange={start:0,count:Infinity}}setAttribute(n,a){this.attributes[n]=a;return this}setDrawRange(s,c){this.drawRange.start=s;this.drawRange.count=c}}
+  class ShaderMaterial{constructor(p){Object.assign(this,p)}}
+  class Points{constructor(g,m){this.geometry=g;this.material=m;this.frustumCulled=true}}
+  class Scene{constructor(){this.children=[]}add(o){this.children.push(o);return this}}
+  class OrthographicCamera{constructor(l,r,t,b,n,f){this.left=l;this.right=r;this.top=t;this.bottom=b;this.near=n;this.far=f;this.zoom=1;this.projectionMatrix=new Float32Array(16);this.updateProjectionMatrix()}
+    updateProjectionMatrix(){const dx=(this.right-this.left)/(2*this.zoom),dy=(this.top-this.bottom)/(2*this.zoom),cx=(this.right+this.left)/2,cy=(this.top+this.bottom)/2,
+        left=cx-dx,right=cx+dx,top=cy+dy,bottom=cy-dy,w=1/(right-left),h=1/(top-bottom),p=1/(this.far-this.near),x=(right+left)*w,y=(top+bottom)*h,z=(this.far+this.near)*p,e=this.projectionMatrix;
+      e.fill(0);e[0]=2*w;e[12]=-x;e[5]=2*h;e[13]=-y;e[10]=-2*p;e[14]=-z;e[15]=1}}
+  const I=new Float32Array([1,0,0,0,0,1,0,0,0,0,1,0,0,0,0,1]);
+  class WebGLRenderer{
+    constructor(o={}){const c=this.domElement=o.canvas||document.createElement('canvas'),a={alpha:!!o.alpha,depth:true,stencil:true,antialias:!!o.antialias,premultipliedAlpha:true,preserveDrawingBuffer:false,powerPreference:o.powerPreference||'default',failIfMajorPerformanceCaveat:false};
+      let g=c.getContext('webgl2',a);this.v2=!!g;if(!g)g=c.getContext('webgl',a)||c.getContext('experimental-webgl',a);this.gl=g;
+      const hp=s=>{const f=g.getShaderPrecisionFormat(s,g.HIGH_FLOAT);return f&&f.precision>0};this.prec=hp(g.VERTEX_SHADER)&&hp(g.FRAGMENT_SHADER)?'highp':'mediump';
+      this.pr=1;this.w=c.width;this.h=c.height;this.progs=new Map();this.bufs=new Map()}
+    setPixelRatio(p){this.pr=p;this.setSize(this.w,this.h,false)}
+    setSize(w,h,style){this.w=w;this.h=h;const c=this.domElement;c.width=Math.floor(w*this.pr);c.height=Math.floor(h*this.pr);if(style!==false){c.style.width=w+'px';c.style.height=h+'px'}}
+    program(m){let P=this.progs.get(m);if(P)return P;const g=this.gl,q=this.prec,
+        vh=this.v2?`#version 300 es\n#define attribute in\n#define varying out\n#define texture2D texture\nprecision ${q} float;\nprecision ${q} int;\n`:`precision ${q} float;\nprecision ${q} int;\n`,
+        fh=this.v2?`#version 300 es\n#define varying in\nout highp vec4 pc_fragColor;\n#define gl_FragColor pc_fragColor\n#define texture2D texture\nprecision ${q} float;\nprecision ${q} int;\n`:`precision ${q} float;\nprecision ${q} int;\n`,
+        sh=(type,src)=>{const s=g.createShader(type);g.shaderSource(s,src);g.compileShader(s);if(!g.getShaderParameter(s,g.COMPILE_STATUS))console.error(g.getShaderInfoLog(s));return s},
+        p=g.createProgram();
+      g.attachShader(p,sh(g.VERTEX_SHADER,vh+'uniform mat4 modelViewMatrix;\nuniform mat4 projectionMatrix;\nattribute vec3 position;\n'+m.vertexShader));
+      g.attachShader(p,sh(g.FRAGMENT_SHADER,fh+m.fragmentShader));g.linkProgram(p);
+      P={p,u:{},a:{}};for(const k of['modelViewMatrix','projectionMatrix',...Object.keys(m.uniforms||{})])P.u[k]=g.getUniformLocation(p,k);this.progs.set(m,P);return P}
+    render(scene,cam){const g=this.gl;g.viewport(0,0,Math.floor(this.w*this.pr),Math.floor(this.h*this.pr));
+      g.colorMask(true,true,true,true);g.depthMask(true);g.clearColor(0,0,0,0);g.clearDepth(1);g.clearStencil(0);g.clear(g.COLOR_BUFFER_BIT|g.DEPTH_BUFFER_BIT|g.STENCIL_BUFFER_BIT);
+      for(const o of scene.children){const m=o.material,G=o.geometry,P=this.program(m);g.useProgram(P.p);
+        g.disable(g.DEPTH_TEST);g.depthMask(m.depthWrite!==false);g.disable(g.CULL_FACE);
+        if(m.transparent){g.enable(g.BLEND);g.blendEquation(g.FUNC_ADD);g.blendFuncSeparate(g.SRC_ALPHA,g.ONE_MINUS_SRC_ALPHA,g.ONE,g.ONE_MINUS_SRC_ALPHA)}else g.disable(g.BLEND);
+        g.uniformMatrix4fv(P.u.modelViewMatrix,false,I);g.uniformMatrix4fv(P.u.projectionMatrix,false,cam.projectionMatrix);
+        for(const k in m.uniforms||{}){const v=m.uniforms[k].value;if(typeof v==='number')g.uniform1f(P.u[k],v)}
+        let n=Infinity;for(const k in G.attributes){const A=G.attributes[k],loc=P.a[k]??(P.a[k]=g.getAttribLocation(P.p,k));if(loc<0)continue;
+          let B=this.bufs.get(A);if(!B){B={b:g.createBuffer(),v:-1};this.bufs.set(A,B);g.bindBuffer(g.ARRAY_BUFFER,B.b);g.bufferData(g.ARRAY_BUFFER,A.array,g.DYNAMIC_DRAW);B.v=A.version}
+          else{g.bindBuffer(g.ARRAY_BUFFER,B.b);if(B.v!==A.version){g.bufferSubData(g.ARRAY_BUFFER,0,A.array);B.v=A.version}}
+          g.enableVertexAttribArray(loc);g.vertexAttribPointer(loc,A.itemSize,g.FLOAT,false,0,0);if(k==='position')n=A.array.length/A.itemSize}
+        const s=G.drawRange.start,c=Math.min(G.drawRange.count,n-s);if(c>0)g.drawArrays(g.POINTS,s,c)}}
+  }
+  return {BufferAttribute,BufferGeometry,ShaderMaterial,Points,Scene,OrthographicCamera,WebGLRenderer};
+})();
+}</script>
 <script src="lib/lenis.min.js"></script>
 <script>
 {
@@ -358,19 +407,20 @@ const pf=$('#pf');if(FINE&&!RM)addEventListener('pointermove',e=>{if(scrollY>inn
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.3});
 
 /* laurels */
-const wins=[['Winner','India Innovates 2026','Urban Solutions, at the Ministry Round in Bharat Mandapam'],['Winner','Zero Day Apocalypse 2026','1st place, with Team Northern Blades'],['Winner','Vibeathon 2026','2nd of 350+ teams, with PinPointer']];
+const wins=[['Winner','India Innovates 2026','Urban Solutions, at the Ministry Round in Bharat Mandapam'],['Winner','Zero Day Apocalypse 2026','1st place, Team Northern Blades'],['Winner','Vibe with Singularity Vibeathon 2026','2nd of 350+ teams, with PinPointer']];
 function laurel(){const c=150,cy=150,r=118;let p=`<path d="M119 264A118 118 0 0 1 53 82" fill="none" stroke="#e9e7e1" stroke-width="1.3" style="--l:240"/><path d="M181 264A118 118 0 0 0 247 82" fill="none" stroke="#e9e7e1" stroke-width="1.3" style="--l:240"/>`;
   for(let i=0;i<9;i++){const a=(254-i*12.5)*Math.PI/180,x=c+Math.cos(a)*r,y=cy-Math.sin(a)*r,a2=a-.05,dx=Math.cos(a2)*r-Math.cos(a)*r,dy=-Math.sin(a2)*r+Math.sin(a)*r,tang=Math.atan2(dy,dx)*180/Math.PI,sz=1-i*.045,dl=(.3+i*.1).toFixed(2);
     for(const [side,mx] of [[1,x],[-1,300-x]])for(const off of [-38,38]){const rot=side>0?tang+off:180-tang-off;
       p+=`<path d="M0 0C${9*sz} ${-6*sz} ${21*sz} ${-6*sz} ${30*sz} 0C${21*sz} ${6*sz} ${9*sz} ${6*sz} 0 0Z" transform="translate(${mx.toFixed(1)} ${y.toFixed(1)}) rotate(${rot.toFixed(1)})" fill="none" stroke="#e9e7e1" stroke-width="1.1" style="--l:70;--d:${dl}s"/>`}}
   return p}
 $('#lau').innerHTML=wins.map(([w,e,y])=>`<div class="lr"><svg viewBox="0 0 300 300" aria-hidden="true">${laurel()}</svg><div><div class="w">${w}</div><div class="e">${e}</div><div class="y">${y}</div></div></div>`).join('');
+{const al=()=>{const bs=$$('.lr>div');bs.forEach(b=>b.style.minHeight='');if(innerWidth<=760)return;const m=Math.max(...bs.map(b=>b.offsetHeight));bs.forEach(b=>b.style.minHeight=m+'px')};al();(document.fonts?document.fonts.ready:Promise.resolve()).then(al);addEventListener('resize',al)}
 $$('.lr,#still').forEach(l=>io.observe(l));
 
 /* skills <-> tools */
 const tools=[['Languages',['Python','C++','TypeScript','JavaScript']],['Backend and APIs',['FastAPI','REST APIs','MQTT','WebSockets']],['Frontend and mobile',['React','Next.js','React Native','Tailwind CSS','Electron']],['Databases',['PostgreSQL','SQLite','Supabase']],['AI and vision',['YOLO','OpenCV','ML Kit OCR','Whisper']],['Developer tools',['Git','GitHub Actions','VS Code','Android Studio','Vite','Jest','Vercel','Cloudflare Workers']]];
 const skills=[['Software Development',['TypeScript','JavaScript','C++','Git','Jest'],'From first commit to tested release'],['Product Design & Prototyping',[],'Led product design and research on PinPointer; designed the traffic system’s workflow'],['System Design & Architecture',['FastAPI','MQTT','WebSockets','PostgreSQL'],'Edge-to-cloud flow in the traffic system'],['API Development & Integration',['FastAPI','REST APIs','WebSockets','Supabase'],'Services the apps talk to'],['AI/ML Integration',['YOLO','OpenCV','ML Kit OCR','Whisper'],'Models inside real products, often on-device'],['Full-Stack Development',['React','Next.js','Tailwind CSS','Supabase','PostgreSQL','Vercel'],'HackFlow, dashboards, Take1 on the web'],['Android Development',['React Native','Android Studio','SQLite'],'PinPointer and offline mobile apps'],['Database Management',['PostgreSQL','SQLite','Supabase'],'Relational, full-text and vector search'],['Real-time Systems',['MQTT','WebSockets'],'Live telemetry and dashboards']];
-$('#tg').innerHTML=tools.map(([g,t])=>`<div><h4>${g}</h4><div class="chips">${t.map(n=>`<span class="chip" data-t="${n}">${n}</span>`).join('')}</div></div>`).join('');
+$('#tg').innerHTML=tools.map(([g,t])=>`<div><h3>${g}</h3><div class="chips">${t.map(n=>`<span class="chip" data-t="${n}">${n}</span>`).join('')}</div></div>`).join('');
 $('#sk').innerHTML=skills.map(([s,t],i)=>`<li><button data-i="${i}" data-c="mid">${s}</button></li>`).join('');
 const tg=$('#tg'),sk=$('#sk'),chips=$$('.chip');let pinned=null;
 function show(i){if(i==null){tg.classList.remove('lit');sk.classList.remove('has');chips.forEach(c=>c.classList.remove('on'));$$('.sk button').forEach(b=>b.classList.remove('on'));return}
@@ -422,7 +472,8 @@ function film(id,draw,init,o={}){const c=document.getElementById(id),x=c.getCont
   const size=()=>{const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio,2);c.width=Math.max(2,Math.round(r.width*d));c.height=Math.max(2,Math.round(r.height*d))};
   size();new ResizeObserver(size).observe(c);
   new IntersectionObserver(e=>{on=e[0].isIntersecting;last=performance.now()},{threshold:.12}).observe(c);
-  btn.addEventListener('click',()=>{paused=!paused;btn.textContent=paused?'Play':'Pause';btn.setAttribute('aria-pressed',String(paused))});
+  btn.addEventListener('click',()=>{paused=!paused;btn.textContent=paused?'Play':'Pause';btn.setAttribute('aria-pressed',String(paused));wrap.classList.toggle('paused',paused)});
+  if(MOB)wrap.addEventListener('click',e=>{if(e.target!==btn&&!RM)btn.click()});
   if(RM)btn.hidden=true;
   (function fr(n){requestAnimationFrame(fr);if(!on)return;let dt=Math.min(.05,(n-last)/1000);last=n;if(paused||RM)dt=0;t+=dt;if(t>=20){t-=20;if(init)st=init()}
     if(MOB){const z=c.width/1000,tg=o.cam?o.cam(t):800;cx=cx==null?tg:cx+(tg-cx)*Math.min(1,dt*2.4);x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.fillStyle=K.bg;x.fillRect(0,0,c.width,c.height);x.setTransform(z,0,0,z,(500-cx)*z,0);draw(x,t,dt,st)}
@@ -598,7 +649,7 @@ function startFilms(){
    Every particle has a velocity, a spring and damping, and the cursor pushes them all. */
 const ready=()=>document.body.classList.add('ready');
 const cv=$('#stage');
-if(!window.THREE){cv.style.display='none';ready()}else{
+if(!window.THREE){cv.style.display='none';ready()}else{const boot=()=>{
   const N=MOB?1300:(innerWidth>1700?3800:3200),MAXM=Math.round(N*.55),LOW=(navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)<=4;let NA=LOW?Math.round(N*.65):N,BASE=MOB?2.2:2.3;
   const R=Math.random,G=()=>(R()+R()+R()-1.5)/1.5;
   let W=innerWidth,H=innerHeight;
@@ -658,7 +709,7 @@ if(!window.THREE){cv.style.display='none';ready()}else{
     db:(g,H)=>{H.fill(()=>g.ellipse(256,120,170,56,0,0,7));H.fill(()=>rrp(g,86,120,340,272,2));H.fill(()=>g.ellipse(256,392,170,56,0,0,7));
       H.cutLine(()=>g.ellipse(256,120,148,38,0,0,7),10);H.cutLine(()=>g.ellipse(256,212,170,56,0,0,Math.PI),10);H.cutLine(()=>g.ellipse(256,302,170,56,0,0,Math.PI),10)}
   };
-  function sampleIcon(draw){const S=512,c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d');g.fillStyle=g.strokeStyle='#fff';g.lineCap=g.lineJoin='round';
+  function sampleIcon(draw){const S=512,c=document.createElement('canvas');c.width=c.height=S;const g=c.getContext('2d',MOB?{willReadFrequently:true}:undefined);g.fillStyle=g.strokeStyle='#fff';g.lineCap=g.lineJoin='round';
     const out=(f)=>{g.globalCompositeOperation='destination-out';f();g.globalCompositeOperation='source-over'};
     const H={fill(p){g.beginPath();p();g.fill()},cut(p){g.beginPath();p();out(()=>g.fill())},line(p,w){g.lineWidth=w;g.beginPath();p();g.stroke()},cutLine(p,w){g.lineWidth=w;g.beginPath();p();out(()=>g.stroke())},
       text(t,x,y,s,solid){g.font=`900 ${s}px "Big Shoulders Display",Impact,sans-serif`;g.textAlign='center';g.textBaseline='middle';solid?g.fillText(t,x,y):out(()=>g.fillText(t,x,y))}};
@@ -695,7 +746,7 @@ if(!window.THREE){cv.style.display='none';ready()}else{
   const turn={},secs=$$('[data-set]');let secEl=null,secName='hero';
   function pick(){let b=null,bv=-1;for(const s of secs){const r=s.getBoundingClientRect(),v=Math.min(r.bottom,H)-Math.max(r.top,0);if(v>bv){bv=v;b=s}}if(b){secEl=b;secName=b.dataset.set}}
   const markIn=r=>r.width>0&&r.top>64&&r.bottom<H-8;
-  const OCC='.hn,.hb,.pf img,.pintro h2,.scene h3,.one,.facts,.lk,.film,.wins h2,.lau,.still,.tally,.kit h2,.ring,.sk,.tg,.bridge .row,.avail,.ct h2,.sub,.mail,.soc,.credits';
+  const OCC='.hn,.hb,.pf img,.pintro h2,.pintro p,.scene h3,.one,.facts,.lk,.film,.wins h2,.lau,.still,.tally,.kit h2,.ring,.sk,.tg,.bridge .row,.avail,.ct h2,.sub,.mail,.soc,.credits';
   function openSpace(){const C=20,cols=Math.ceil(W/C),rows=Math.ceil(H/C),g=new Uint8Array(cols*rows),d=new Uint16Array(cols*rows);
     for(let r=0;r<rows;r++)for(let c=0;c<cols;c++)if(r*C<84||c*C<14||(c+1)*C>W-14||(r+1)*C>H-10)g[r*cols+c]=1;
     document.querySelectorAll(OCC).forEach(el=>{const b=el.getBoundingClientRect();if(b.bottom<0||b.top>H||!b.width)return;const p=18,
@@ -792,7 +843,10 @@ if(!window.THREE){cv.style.display='none';ready()}else{
           const ex=tx-px[i],ey=ty-py[i],d=Math.sqrt(ex*ex+ey*ey);if(d>.01){const ux=ex/d,uy=ey/d,vt=vx[i]*ux+vy[i]*uy,lim=.26*d+.3;if(vt>lim){const c=vt-lim;vx[i]-=ux*c;vy[i]-=uy*c}}}px[i]+=vx[i]*f;py[i]+=vy[i]*f}
       bc[i]+=(bt-bc[i])*bl;const j=i*3;pos[j]=px[i];pos[j+1]=-py[i];bA[i]=bc[i];sA[i]=BASE*sz[i]*ps}
     geo.attributes.position.needsUpdate=true;geo.attributes.aB.needsUpdate=true;geo.attributes.aS.needsUpdate=true;renderer.render(scene,cam);lw=performance.now()/1000-t})();
-}
+
+  /* phones: trace every shape while idle, so none is traced mid-scroll */
+  if(MOB){const names=[...new Set(Object.values(SETS).flat())],ric=window.requestIdleCallback||(f=>setTimeout(f,200));let k=0;const step=()=>{if(k<names.length){shapePts(names[k++]);ric(step)}};(document.fonts?document.fonts.ready:Promise.resolve()).then(()=>ric(step))}
+};if(MOB)requestAnimationFrame(()=>setTimeout(boot,0));else boot()}
 }
 </script>
 </body>
