@@ -4,10 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sawant Chandra — student, builder, founder</title>
-<meta name="description" content="Sawant Chandra is a second-year IT student at MAIT who learns by building: Take1, PinPointer, an AI traffic system that won India Innovates 2026, and HackFlow.">
+<meta name="description" content="Sawant Chandra is a second-year IT student at MAIT who learns by building: Take1, PinPointer, an AI traffic system that won the Urban Solutions track at India Innovates 2026, and HackFlow.">
 <meta property="og:title" content="Sawant Chandra">
 <meta property="og:description" content="Second-year IT student who learns by building.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%23000%27/%3E%3Ctext x=%2732%27 y=%2745%27 font-family=%27Impact,Arial Narrow,sans-serif%27 font-size=%2734%27 font-weight=%27900%27 text-anchor=%27middle%27 fill=%27%23e9e7e1%27%3ESC%3C/text%3E%3C/svg%3E">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://scrocxx.github.io/portfolio/">
+<meta property="og:image" content="https://scrocxx.github.io/portfolio/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sawant Chandra, second-year IT student who learns by building">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cg fill='none' stroke='%23e9e7e1' stroke-width='5.5' stroke-linejoin='round' transform='translate(1.2 0)'%3E%3Cpath d='M30 17H19.5Q14 17 14 22.5V26.5Q14 32 19.5 32H24.5Q30 32 30 37.5V41.5Q30 47 24.5 47H14'/%3E%3Cpath d='M50 17H41.5Q36 17 36 22.5V41.5Q36 47 41.5 47H50'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -57,6 +64,7 @@ header.past .lg span{transform:none}
 .nv nav{display:flex;gap:28px}.nv nav a{text-decoration:none;font-weight:500;font-size:15px;position:relative;padding:6px 0}
 .nv nav a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .5s cubic-bezier(.16,1,.3,1)}
 .nv nav a:hover::after{transform:scaleX(1);transform-origin:left}
+@media(max-width:759px){header{mix-blend-mode:normal;background:linear-gradient(#000 0,#000 55%,rgba(0,0,0,.65) 80%,rgba(0,0,0,0));padding-bottom:18px;transition:transform .45s cubic-bezier(.16,1,.3,1)}header.hide{transform:translateY(-110%)}}
 @media(max-width:560px){.nv nav{gap:18px}.nv nav a{font-size:14px}.nv nav a:nth-child(2),.nv nav a:nth-child(3){display:none}.lg{font-size:20px}}
 </style>
 <header id="hdr"><div class="wrap nv"><a class="lg" href="#top" data-c="mid" aria-label="Back to top">Sawant Chandra</a><nav><a href="#projects" data-c="mid">Projects</a><a href="#wins" data-c="mid">Wins</a><a href="#skills" data-c="mid">Skills</a><a href="#contact" data-c="mid">Say hi</a></nav></div></header>
@@ -120,6 +128,8 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 .fp{position:absolute;right:12px;top:10px;background:rgba(0,0,0,.55);color:var(--bone);border:1px solid var(--line);border-radius:99px;font:600 12.5px "Hanken Grotesk";padding:6px 12px;opacity:0;transition:opacity .3s}
 .film:hover .fp,.fp:focus-visible{opacity:1}
 .mark{width:230px;height:230px;margin:0 0 14px -18px}.mark.c{margin:0 auto 18px}.mark.sm{width:190px;height:190px}
+@media(max-width:900px){.facts,.lk{max-width:620px}}
+@media(max-width:759px){.scene{min-height:0;padding-block:52px 20px}.film{aspect-ratio:4/5}}
 @media(max-width:900px){.mark,.mark.sm{width:160px;height:160px;margin-left:-10px}.mark.c{margin:0 auto 14px}.sg,.scene.flip .sg{grid-template-columns:1fr}.scene.flip .media{order:0}}
 </style>
 <section class="pintro wrap" id="projects" data-set="projects" data-shape="0" data-op=".3" data-x="1">
@@ -134,7 +144,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
     <dl class="facts">
       <dt>Role</dt><dd>Solo project. I designed and built all of it.</dd>
       <dt>Status</dt><dd><span class="badge">Live</span>Web app and Windows installer</dd>
-      <dt>How</dt><dd>Whisper runs locally for voice commands; cuts land on keyframes inside Web Workers; export streams to MP4 with captions.</dd>
+      <dt>How</dt><dd>Voice commands run on your own computer, so nothing leaves it. Cuts happen while you record, and you export an MP4 with captions.</dd>
       <dt>Stack</dt><dd>React, TypeScript, Electron, WebCodecs, Transformers.js</dd>
     </dl>
     <div class="lk"><a href="https://take1-coral.vercel.app/" target="_blank" rel="noopener" data-c="mid">Try Take1</a><a href="https://youtu.be/eM0dT7hIP1M" target="_blank" rel="noopener" data-c="mid">Watch the demo</a><a href="https://github.com/ScRocXx/Take1" target="_blank" rel="noopener" data-c="mid">Source</a></div>
@@ -169,7 +179,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
       <dt>Result</dt><dd>Won Urban Solutions at India Innovates 2026; talked through a possible pilot with government representatives</dd>
       <dt>Stack</dt><dd>YOLOv11, OpenCV, FastAPI, MQTT, PostgreSQL, Next.js</dd>
     </dl>
-    <div class="lk"><a href="https://traffic-manager-northern-blades.vercel.app/" target="_blank" rel="noopener" data-c="mid">Open the dashboard</a><a href="https://github.com/ScRocXx/AI-TrafficManager" target="_blank" rel="noopener" data-c="mid">Source</a></div>
+    <div class="lk"><a href="https://traffic-manager-northern-blades.vercel.app/" target="_blank" rel="noopener" data-c="mid">Open the demo dashboard</a><a href="https://github.com/ScRocXx/AI-TrafficManager" target="_blank" rel="noopener" data-c="mid">Source</a></div>
   </div>
   <div class="media"><div class="film"><canvas id="f-traffic" role="img" aria-label="Animation: a junction seen from above, vehicles detected in boxes, the busy road gets a longer green, and an ambulance gets priority."></canvas><button class="fp" aria-pressed="false">Pause</button><div class="fb"><i></i></div></div></div>
 </div></section>
@@ -202,21 +212,22 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 .lr .w{font:700 15px "Hanken Grotesk";color:var(--ash)}
 .lr .e{font:900 clamp(26px,2.5vw,40px)/.92 "Big Shoulders Display";margin:8px 0}
 .lr .y{font-size:13.5px;color:var(--ash);line-height:1.4}
-.still{margin:clamp(60px,8vw,110px) auto 0;max-width:1100px}
+.still{margin:clamp(48px,6vw,84px) auto 0;max-width:1100px}
 .still .fr{aspect-ratio:2.39/1;overflow:hidden;border-radius:4px}
 .still img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.6s cubic-bezier(.16,1,.3,1)}
 .still.in img{transform:scale(1)}
 .still figcaption{margin-top:14px;font-size:15px;color:var(--ash)}
-.tally{text-align:center;margin:56px auto 0;font-size:clamp(19px,1.6vw,22px);max-width:44ch;color:var(--ash)}.tally{display:flex;justify-content:center;gap:clamp(20px,4vw,56px);flex-wrap:wrap}.tally b{color:var(--bone);font:900 1.6em/1 "Big Shoulders Display";margin-right:6px}
+.tally{text-align:center;margin:clamp(48px,6vw,84px) auto 0;font-size:clamp(19px,1.6vw,22px);max-width:44ch;color:var(--ash)}.tally{display:flex;justify-content:center;gap:clamp(20px,4vw,56px);flex-wrap:wrap}.tally b{color:var(--bone);font:900 1.6em/1 "Big Shoulders Display";margin-right:6px}
 @media(max-width:760px){.lau{grid-template-columns:1fr;max-width:330px;margin:0 auto}}
+@media(max-width:759px){.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;font-size:16px;line-height:1.25}.tally span{display:flex;flex-direction:column;align-items:center;gap:6px}.tally b{margin:0;font-size:2.2em}}
 </style>
 <section class="wins wrap" id="wins" data-set="wins" data-shape="5" data-op="1" data-x="0">
   <div class="mark c" aria-hidden="true"></div>
   <h2 class="disp">Wins along the way</h2>
   <div class="lau" id="lau"></div>
+  <p class="tally"><span><b>15+</b> hackathons</span><span><b>3</b> wins</span><span><b>7</b> finalist finishes</span></p>
   <figure class="still" id="still"><div class="fr"><img src="img/still-zero-day.webp" alt="Team Northern Blades receiving certificates on stage at Zero Day Apocalypse 2026" loading="lazy" width="1333" height="558"></div>
     <figcaption>Zero Day Apocalypse 2026, first place.</figcaption></figure>
-  <p class="tally"><span><b>15+</b> hackathons</span><span><b>3</b> wins</span><span><b>7</b> finals</span></p>
 </section>
 
 <!-- Skills -->
@@ -324,6 +335,7 @@ $$('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{const t=document.qu
 /* header name: letters roll in once the big name has scrolled away */
 const lg=$('.lg');lg.innerHTML=[...lg.textContent].map((c,i)=>`<span style="--i:${i}">${c===' '?'&nbsp;':c}</span>`).join('');
 new IntersectionObserver(e=>$('#hdr').classList.toggle('past',!e[0].isIntersecting),{rootMargin:'-60px 0px 0px 0px'}).observe($('#bigname'));
+{let ly=scrollY;const hd=$('#hdr');addEventListener('scroll',()=>{const y=scrollY,d=y-ly;if(Math.abs(d)<8)return;hd.classList.toggle('hide',innerWidth<760&&d>0&&y>240);ly=y},{passive:true})}
 
 /* cursor */
 const cur=$('#cur');
@@ -338,7 +350,7 @@ const pf=$('#pf');if(FINE&&!RM)addEventListener('pointermove',e=>{if(scrollY>inn
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.3});
 
 /* laurels */
-const wins=[['Winner','India Innovates 2026','Urban Solutions, at the Ministry Round in Bharat Mandapam'],['First place','Zero Day Apocalypse 2026','With Team Northern Blades'],['Runner-up','Vibeathon 2026','2nd of 350+ teams, with PinPointer']];
+const wins=[['Winner','India Innovates 2026','Urban Solutions, at the Ministry Round in Bharat Mandapam'],['Winner','Zero Day Apocalypse 2026','1st place, with Team Northern Blades'],['Winner','Vibeathon 2026','2nd of 350+ teams, with PinPointer']];
 function laurel(){const c=150,cy=150,r=118;let p=`<path d="M119 264A118 118 0 0 1 53 82" fill="none" stroke="#e9e7e1" stroke-width="1.3" style="--l:240"/><path d="M181 264A118 118 0 0 0 247 82" fill="none" stroke="#e9e7e1" stroke-width="1.3" style="--l:240"/>`;
   for(let i=0;i<9;i++){const a=(254-i*12.5)*Math.PI/180,x=c+Math.cos(a)*r,y=cy-Math.sin(a)*r,a2=a-.05,dx=Math.cos(a2)*r-Math.cos(a)*r,dy=-Math.sin(a2)*r+Math.sin(a)*r,tang=Math.atan2(dy,dx)*180/Math.PI,sz=1-i*.045,dl=(.3+i*.1).toFixed(2);
     for(const [side,mx] of [[1,x],[-1,300-x]])for(const off of [-38,38]){const rot=side>0?tang+off:180-tang-off;
@@ -349,7 +361,7 @@ $$('.lr,#still').forEach(l=>io.observe(l));
 
 /* skills <-> tools */
 const tools=[['Languages',['Python','C++','TypeScript','JavaScript']],['Backend and APIs',['FastAPI','REST APIs','MQTT','WebSockets']],['Frontend and mobile',['React','Next.js','React Native','Tailwind CSS','Electron']],['Databases',['PostgreSQL','SQLite','Supabase']],['AI and vision',['YOLO','OpenCV','ML Kit OCR','Whisper']],['Developer tools',['Git','GitHub Actions','VS Code','Android Studio','Vite','Jest','Vercel','Cloudflare Workers']]];
-const skills=[['Python Development',['Python','FastAPI','OpenCV'],'Backends and computer-vision pipelines'],['Software Development',['TypeScript','JavaScript','C++','Git','Jest'],'From first commit to tested release'],['System Design & Architecture',['FastAPI','MQTT','WebSockets','PostgreSQL'],'Edge-to-cloud flow in the traffic system'],['API Development & Integration',['FastAPI','REST APIs','WebSockets','Supabase'],'Services the apps talk to'],['AI/ML Integration',['YOLO','OpenCV','ML Kit OCR','Whisper'],'Models inside real products, often on-device'],['Full-Stack Development',['React','Next.js','Tailwind CSS','Supabase','PostgreSQL','Vercel'],'HackFlow, dashboards, Take1 on the web'],['Android Development',['React Native','Android Studio','SQLite'],'PinPointer and offline mobile apps'],['Database Management',['PostgreSQL','SQLite','Supabase'],'Relational, full-text and vector search'],['Real-time Systems',['MQTT','WebSockets'],'Live telemetry and dashboards'],['Team Leadership',[],'Running Northern Blades and hackathon teams']];
+const skills=[['Software Development',['TypeScript','JavaScript','C++','Git','Jest'],'From first commit to tested release'],['Product Design & Prototyping',[],'Led product design and research on PinPointer; designed the traffic system’s workflow'],['System Design & Architecture',['FastAPI','MQTT','WebSockets','PostgreSQL'],'Edge-to-cloud flow in the traffic system'],['API Development & Integration',['FastAPI','REST APIs','WebSockets','Supabase'],'Services the apps talk to'],['AI/ML Integration',['YOLO','OpenCV','ML Kit OCR','Whisper'],'Models inside real products, often on-device'],['Full-Stack Development',['React','Next.js','Tailwind CSS','Supabase','PostgreSQL','Vercel'],'HackFlow, dashboards, Take1 on the web'],['Android Development',['React Native','Android Studio','SQLite'],'PinPointer and offline mobile apps'],['Database Management',['PostgreSQL','SQLite','Supabase'],'Relational, full-text and vector search'],['Real-time Systems',['MQTT','WebSockets'],'Live telemetry and dashboards']];
 $('#tg').innerHTML=tools.map(([g,t])=>`<div><h4>${g}</h4><div class="chips">${t.map(n=>`<span class="chip" data-t="${n}">${n}</span>`).join('')}</div></div>`).join('');
 $('#sk').innerHTML=skills.map(([s,t],i)=>`<li><button data-i="${i}" data-c="mid">${s}</button></li>`).join('');
 const tg=$('#tg'),sk=$('#sk'),chips=$$('.chip');let pinned=null;
@@ -387,18 +399,26 @@ const K={bone:'#e9e7e1',ash:'#8b8a86',dim:'rgba(233,231,225,.22)',faint:'rgba(23
 const cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),seg=(t,a,b)=>cl((t-a)/(b-a)),ez=k=>k<.5?4*k*k*k:1-Math.pow(-2*k+2,3)/2,win=(t,a,b,f=.45)=>Math.min(seg(t,a,a+f),1-seg(t,b-f,b)),lerp=(a,b,k)=>a+(b-a)*k;
 function tx(x,s,X,Y,o={}){x.save();x.globalAlpha*=o.a??1;x.fillStyle=o.c||K.bone;x.font=`${o.w||500} ${o.s||28}px ${o.f||HG}`;x.textAlign=o.al||'left';x.textBaseline='alphabetic';x.fillText(s,X,Y);x.restore()}
 function rr(x,X,Y,w,h,r){r=Math.min(r,w/2,h/2);x.beginPath();x.moveTo(X+r,Y);x.arcTo(X+w,Y,X+w,Y+h,r);x.arcTo(X+w,Y+h,X,Y+h,r);x.arcTo(X,Y+h,X,Y,r);x.arcTo(X,Y,X+w,Y,r);x.closePath()}
-function chrome(x,t,label){const g=x.createLinearGradient(0,790,0,1000);g.addColorStop(0,'rgba(7,7,7,0)');g.addColorStop(1,'rgba(7,7,7,.94)');x.fillStyle=g;x.fillRect(0,790,1600,210);
+function chrome(x,t,label){if(MOB){const z=x.canvas.width/1000;x.save();x.setTransform(z,0,0,z,0,0);x.globalAlpha=1;const g=x.createLinearGradient(0,900,0,1004);g.addColorStop(0,'rgba(7,7,7,0)');g.addColorStop(1,K.bg);x.fillStyle=g;x.fillRect(0,900,1000,104);x.fillStyle=K.bg;x.fillRect(0,1004,1000,260);
+    x.fillStyle='rgba(7,7,7,.75)';x.fillRect(0,0,1000,92);tx(x,label,40,60,{s:30,c:K.ash});tx(x,`00:${String(Math.floor(t)).padStart(2,'0')} / 00:20`,960,60,{s:30,c:K.ash,al:'right'});x.restore();return}
+  const g=x.createLinearGradient(0,790,0,1000);g.addColorStop(0,'rgba(7,7,7,0)');g.addColorStop(1,'rgba(7,7,7,.94)');x.fillStyle=g;x.fillRect(0,790,1600,210);
   tx(x,label,80,62,{s:21,c:K.ash});tx(x,`00:${String(Math.floor(t)).padStart(2,'0')} / 00:20`,1520,62,{s:21,c:K.ash,al:'right'})}
-function caps(x,t,list){for(const [a,b,s] of list){const k=win(t,a,b,.4);if(k>0)tx(x,s,80,944+(1-ez(seg(t,a,a+.5)))*16,{s:58,f:BS,w:800,a:k})}}
-function film(id,draw,init){const c=document.getElementById(id),x=c.getContext('2d'),wrap=c.parentElement,bar=wrap.querySelector('.fb i'),btn=wrap.querySelector('.fp');
-  let t=RM?11:0,last=performance.now(),on=false,paused=false,st=init?init():{};
+function caps(x,t,list){if(MOB){const z=x.canvas.width/1000;x.save();x.setTransform(z,0,0,z,0,0);x.globalAlpha=1;x.font=`800 64px ${BS}`;
+    for(const [a,b,s] of list){const k=win(t,a,b,.4);if(k<=0)continue;const dy=(1-ez(seg(t,a,a+.5)))*14,w=s.split(' '),L=[''];
+      for(const v of w){const n=L[L.length-1]?L[L.length-1]+' '+v:v;if(x.measureText(n).width>920&&L[L.length-1])L.push(v);else L[L.length-1]=n}
+      L.forEach((l,i)=>tx(x,l,40,1112+(i-(L.length-1)/2)*70+dy,{s:64,f:BS,w:800,a:k}))}
+    x.restore();return}
+  for(const [a,b,s] of list){const k=win(t,a,b,.4);if(k>0)tx(x,s,80,944+(1-ez(seg(t,a,a+.5)))*16,{s:58,f:BS,w:800,a:k})}}
+function film(id,draw,init,o={}){const c=document.getElementById(id),x=c.getContext('2d'),wrap=c.parentElement,bar=wrap.querySelector('.fb i'),btn=wrap.querySelector('.fp');
+  let cx=null,t=RM?11:(MOB&&o.t0)||0,last=performance.now(),on=false,paused=false,st=init?init():{};
   const size=()=>{const r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio,2);c.width=Math.max(2,Math.round(r.width*d));c.height=Math.max(2,Math.round(r.height*d))};
   size();new ResizeObserver(size).observe(c);
   new IntersectionObserver(e=>{on=e[0].isIntersecting;last=performance.now()},{threshold:.12}).observe(c);
   btn.addEventListener('click',()=>{paused=!paused;btn.textContent=paused?'Play':'Pause';btn.setAttribute('aria-pressed',String(paused))});
   if(RM)btn.hidden=true;
   (function fr(n){requestAnimationFrame(fr);if(!on)return;let dt=Math.min(.05,(n-last)/1000);last=n;if(paused||RM)dt=0;t+=dt;if(t>=20){t-=20;if(init)st=init()}
-    const s=c.width/1600;x.setTransform(s,0,0,s,0,0);x.globalAlpha=1;x.fillStyle=K.bg;x.fillRect(0,0,1600,1000);draw(x,t,dt,st);x.globalAlpha=1;bar.style.transform=`scaleX(${t/20})`})(last)}
+    if(MOB){const z=c.width/1000,tg=o.cam?o.cam(t):800;cx=cx==null?tg:cx+(tg-cx)*Math.min(1,dt*2.4);x.setTransform(1,0,0,1,0,0);x.globalAlpha=1;x.fillStyle=K.bg;x.fillRect(0,0,c.width,c.height);x.setTransform(z,0,0,z,(500-cx)*z,0);draw(x,t,dt,st)}
+    else{const s=c.width/1600;x.setTransform(s,0,0,s,0,0);x.globalAlpha=1;x.fillStyle=K.bg;x.fillRect(0,0,1600,1000);draw(x,t,dt,st)}x.globalAlpha=1;bar.style.transform=`scaleX(${t/20})`})(last)}
 
 /* ---- Take1 ---- */
 const LW=[.62,.45,.8,.36,.7,.55,.3,.66,.5,.74,.4,.58];
@@ -557,7 +577,11 @@ function hack(x,t){const A=seg(t,0,.35)*(1-seg(t,19.5,20));x.globalAlpha=A;
   chrome(x,t,'HackFlow');
   caps(x,t,[[.3,4,'Hackathon details arrive as a messy forward.'],[4,7,'HackFlow finds every deadline in it.'],[7,9.8,'Each round lands on one timeline.'],[9.8,13.8,'Tasks get owners. Done means done.'],[13.8,17.6,'Reminders go out before every cutoff.'],[17.6,19.9,'Paste a link. Get a plan.']])}
 
-function startFilms(){film('f-take1',take1);film('f-pin',pin,pinInit);film('f-traffic',traffic,trInit);film('f-hack',hack)}
+function startFilms(){
+  film('f-take1',take1,null,{t0:1.6,cam:t=>t<2?800:t<10?520+(t-2)*70:t<11.4?1080:t<13.6?800:t<17.2?1040:1100});
+  film('f-pin',pin,pinInit,{cam:t=>t<3.3?800:1050});
+  film('f-traffic',traffic,trInit,{t0:1.2,cam:t=>t<4?560:t<11.3?1100:t<15.9?600:800});
+  film('f-hack',hack,null,{t0:.6,cam:t=>t<7?500:1100})}
 (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(startFilms);
 
 /* ================= the swarm =================
@@ -583,7 +607,7 @@ if(!window.THREE){cv.style.display='none';ready()}else{
   const starP=(g,cx,cy,ro,ri)=>{for(let k=0;k<10;k++){const a=-Math.PI/2+k*Math.PI/5,r=k%2?ri:ro;g[k?'lineTo':'moveTo'](cx+Math.cos(a)*r,cy+Math.sin(a)*r)}g.closePath()};
   const stripes=(g,H,x,y,w,h)=>{for(let k=0;k<5;k++){const s=x+18+k*64;H.cut(()=>{g.moveTo(s,y+h);g.lineTo(s+30,y);g.lineTo(s+56,y);g.lineTo(s+26,y+h);g.closePath()})}};
   const ICON={
-    clapper:(g,H)=>{H.fill(()=>rrp(g,96,252,320,190,16));H.text('TAKE 1',256,352,128);H.fill(()=>rrp(g,96,200,320,44,8));stripes(g,H,96,200,320,44);
+    clapper:(g,H)=>{H.fill(()=>rrp(g,96,252,320,190,16));H.cutLine(()=>{g.moveTo(96,322);g.lineTo(416,322);g.moveTo(256,322);g.lineTo(256,442)},10);H.fill(()=>rrp(g,96,200,320,44,8));stripes(g,H,96,200,320,44);
       g.save();g.translate(100,196);g.rotate(-.3);g.translate(-100,-196);H.fill(()=>rrp(g,96,146,320,44,8));stripes(g,H,96,146,320,44);g.restore();H.fill(()=>g.arc(104,198,12,0,7))},
     scissors:(g,H)=>{H.line(()=>{g.moveTo(200,340);g.lineTo(352,72)},28);H.line(()=>{g.moveTo(312,340);g.lineTo(160,72)},28);H.line(()=>g.arc(170,392,54,0,7),20);H.line(()=>g.arc(342,392,54,0,7),20);H.cut(()=>g.arc(256,241,11,0,7))},
     wave:(g,H)=>{for(let k=0;k<15;k++){const x=64+k*27.4,h=(Math.abs(Math.sin(k*.75+.4))*.8+.2)*(k%4===1?1:.72)*190;H.line(()=>{g.moveTo(x,256-h);g.lineTo(x,256+h)},14)}},
@@ -617,6 +641,8 @@ if(!window.THREE){cv.style.display='none';ready()}else{
       H.fill(()=>g.arc(256,322,140,0,7));H.cut(()=>g.arc(256,322,110,0,7));H.fill(()=>g.arc(256,322,96,0,7));H.text('1',256,330,150)},
     podium:(g,H)=>{H.fill(()=>rrp(g,186,196,140,256,8));H.fill(()=>rrp(g,40,284,142,168,8));H.fill(()=>rrp(g,330,322,142,130,8));H.text('1',256,300,110);H.text('2',111,370,92);H.text('3',401,390,82);H.fill(()=>starP(g,256,120,46,19))},
     star:(g,H)=>{H.fill(()=>starP(g,256,270,218,92));H.cut(()=>starP(g,256,270,150,62))},
+    terminal:(g,H)=>{H.fill(()=>rrp(g,56,92,400,328,30));H.cut(()=>rrp(g,80,156,352,240,12));[106,140,174].forEach(x=>H.cut(()=>g.arc(x,124,10,0,7)));
+      H.line(()=>{g.moveTo(132,214);g.lineTo(198,270);g.lineTo(132,326)},26);H.line(()=>{g.moveTo(228,330);g.lineTo(330,330)},26)},
     code:(g,H)=>{H.line(()=>{g.moveTo(196,150);g.lineTo(96,256);g.lineTo(196,362)},36);H.line(()=>{g.moveTo(316,150);g.lineTo(416,256);g.lineTo(316,362)},36);H.line(()=>{g.moveTo(290,112);g.lineTo(222,400)},30)},
     chip:(g,H)=>{for(let k=0;k<5;k++){const o=150+k*53;H.line(()=>{g.moveTo(o,40);g.lineTo(o,110);g.moveTo(o,402);g.lineTo(o,472);g.moveTo(40,o);g.lineTo(110,o);g.moveTo(402,o);g.lineTo(472,o)},14)}
       H.fill(()=>rrp(g,110,110,292,292,30));H.cut(()=>rrp(g,150,150,212,212,14));H.text('AI',256,262,150,1)},
@@ -631,7 +657,7 @@ if(!window.THREE){cv.style.display='none';ready()}else{
     draw(g,H);const d=g.getImageData(0,0,S,S).data,F=[],L=[],o=3,A=i=>d[i*4+3]>120;
     for(let y=o;y<S-o;y++)for(let x=o;x<S-o;x++){const i=y*S+x;if(!A(i))continue;F.push(i);if(!A(i-o)||!A(i+o)||!A(i-o*S)||!A(i+o*S))L.push(i)}
     const r=new Float32Array(MAXM*4);
-    for(let k=0;k<MAXM;k++){const e=R()<.6&&L.length,a=e?L:F,i=a[(R()*a.length)|0];r[k*4]=((i%S)+R()-256)/256;r[k*4+1]=-(((i/S)|0)+R()-256)/256;r[k*4+2]=e?G()*.05:(R()*2-1)*.22;r[k*4+3]=e?.95:.42}
+    for(let k=0;k<MAXM;k++){const e=R()<(MOB?.97:.6)&&L.length,a=e?L:F,i=a[(R()*a.length)|0];r[k*4]=((i%S)+R()-256)/256;r[k*4+1]=-(((i/S)|0)+R()-256)/256;r[k*4+2]=e?G()*.05:(R()*2-1)*.22;r[k*4+3]=e?.95:.42}
     return r}
   function cubePts(){const V=[];for(const x of[-1,1])for(const y of[-1,1])for(const z of[-1,1])V.push([x,y,z]);const E=[];
     for(let a=0;a<8;a++)for(let b=a+1;b<8;b++){let d=0;for(let k=0;k<3;k++)if(V[a][k]!==V[b][k])d++;if(d===1)E.push([a,b])}
@@ -657,7 +683,7 @@ if(!window.THREE){cv.style.display='none';ready()}else{
 
   /* ---- where we are, and what to show there ---- */
   const SETS={hero:[],projects:['cube','code'],take1:['clapper','scissors','wave','play'],pinpointer:['pin','phone','lens','nocloud'],traffic:['light','car','cross','junction'],
-    hackflow:['route','calendar','bell','list'],wins:['trophy','medal','podium','star'],skills:['code','chip','gear','db'],storm:[]};
+    hackflow:['route','calendar','bell','list'],wins:['trophy','medal','podium','star'],skills:['terminal','chip','gear','db'],storm:[]};
   const turn={},secs=$$('[data-set]');let secEl=null,secName='hero';
   function pick(){let b=null,bv=-1;for(const s of secs){const r=s.getBoundingClientRect(),v=Math.min(r.bottom,H)-Math.max(r.top,0);if(v>bv){bv=v;b=s}}if(b){secEl=b;secName=b.dataset.set}}
   const markIn=r=>r.width>0&&r.top>64&&r.bottom<H-8;
@@ -679,7 +705,8 @@ if(!window.THREE){cv.style.display='none';ready()}else{
       else{r[o]=R()*6.283;r[o+1]=R()*2-1;r[o+2]=1+G()*.02;r[o+3]=.26}}return r}
   const MB=Math.round(N*(MOB?.26:.18)),slotB=new Int32Array(N).fill(-1),PB=cylPts(MB),ringEl=document.getElementById('ring');let orb=null;
   const slot=new Int32Array(N).fill(-1),dist=new Float32Array(N),ord=Array.from({length:N},(_,i)=>i),perm=new Uint16Array(MAXM),del=new Float32Array(N).map(()=>R()*.22);
-  const nextName=()=>{const set=SETS[secName]||[];return set.length?set[(turn[secName]=(turn[secName]??-1)+1)%set.length]:null};
+  const nextName=(n=secName)=>{const set=SETS[n]||[];return set.length?set[(turn[n]=(turn[n]??-1)+1)%set.length]:null};
+  const MARKS=$$('.mark');
   /* the nearest dots join the shape, each takes a random place in it */
   /* members are drawn from the whole field (current members kept first), so the dust thins evenly instead of leaving a hole */
   function gather(cx,cy,M){let n=0;for(let i=0;i<N;i++)if(slot[i]>=0&&slotB[i]<0)ord[n++]=i;for(let k=n-1;k>0;k--){const j=(R()*(k+1))|0,v=ord[k];ord[k]=ord[j];ord[j]=v}
@@ -711,16 +738,18 @@ if(!window.THREE){cv.style.display='none';ready()}else{
     if(vel>.6)calm=t;const settled=t-calm>.25;
     if(settled&&!wasSettled&&!RM)kick(.5);wasSettled=settled;
     /* keep a shape on screen the whole way down */
-    const set=SETS[secName]||[],mk=secEl&&secEl.querySelector('.mark'),mr=mk?mk.getBoundingClientRect():null;
-    if(!set.length)form=null;
+    let set=SETS[secName]||[],mk=secEl&&secEl.querySelector('.mark'),mr=mk?mk.getBoundingClientRect():null;
+    if(MOB){let best=null,bd=1e9;for(const m of MARKS){const r=m.getBoundingClientRect();if(r.width>0&&r.bottom>30&&r.top<H-30){const d=Math.abs(r.top+r.height/2-H*.45);if(d<bd){bd=d;best=m}}}
+      if(!best)form=null;else{const sn=best.closest('[data-set]').dataset.set;set=SETS[sn]||[];if(!set.length)form=null;else if(!form||form.mark!==best){newForm({mark:best},nextName(sn));form.sec=sn}}}
+    else if(!set.length)form=null;
     else if(mr&&markIn(mr)){if(!form||form.mark!==mk)newForm({mark:mk},nextName())}
     else{let ok=false,off=true;
       if(form){if(form.mark){const r=form.mark.getBoundingClientRect();ok=form.mark===mk&&r.bottom>40&&r.top<H-40;off=r.bottom<0||r.top>H}
         else{const cy=form.cyDoc-scrollY;ok=form.sec===secName&&cy>40&&cy<H-30;off=cy<-form.s*.5||cy>H+form.s*.5}}
       if(!ok&&t>nextTry){nextTry=t+.35;const sp=openSpace();if(sp)newForm({cx:sp.cx,cyDoc:sp.cy+scrollY,s:sp.s},nextName());else if(off)form=null}}
     /* standing still: splash, then merge into the next shape */
-    if(form&&settled&&set.length>1&&form.sec===secName&&t-form.t0>5.5){const r=form.mark?form.mark.getBoundingClientRect():null,cx=r?r.left+r.width/2:form.cx,cy=r?r.top+r.height/2:form.cyDoc-scrollY;
-      newForm(form.mark?{mark:form.mark}:{cx:form.cx,cyDoc:form.cyDoc,s:form.s},nextName())}
+    if(form&&settled&&set.length>1&&(MOB||form.sec===secName)&&t-form.t0>5.5){const sn=form.sec;const r=form.mark?form.mark.getBoundingClientRect():null,cx=r?r.left+r.width/2:form.cx,cy=r?r.top+r.height/2:form.cyDoc-scrollY;
+      newForm(form.mark?{mark:form.mark}:{cx:form.cx,cyDoc:form.cyDoc,s:form.s},nextName(sn));form.sec=sn}
     /* the orbit stands around the word ring while it is on screen */
     let ocx=0,ocy=0,ofs=0,oca=1,osa=0,ocb=1,osb=0;
     if(ringEl){const r=ringEl.getBoundingClientRect(),vis=r.bottom>-60&&r.top<H+60;
