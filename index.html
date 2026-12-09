@@ -15,8 +15,16 @@
 <meta property="og:image:alt" content="Sawant Chandra, second-year IT student who learns by building">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cg fill='none' stroke='%23e9e7e1' stroke-width='5.5' stroke-linejoin='round' transform='translate(1.2 0)'%3E%3Cpath d='M30 17H19.5Q14 17 14 22.5V26.5Q14 32 19.5 32H24.5Q30 32 30 37.5V41.5Q30 47 24.5 47H14'/%3E%3Cpath d='M50 17H41.5Q36 17 36 22.5V41.5Q36 47 41.5 47H50'/%3E%3C/g%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/bsd-900.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Big Shoulders Display";font-weight:600;font-display:swap;src:url(fonts/bsd-600.woff2) format("woff2")}
+@font-face{font-family:"Big Shoulders Display";font-weight:800;font-display:swap;src:url(fonts/bsd-800.woff2) format("woff2")}
+@font-face{font-family:"Big Shoulders Display";font-weight:900;font-display:swap;src:url(fonts/bsd-900.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:400;font-display:swap;src:url(fonts/hg-400.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:500;font-display:swap;src:url(fonts/hg-500.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:600;font-display:swap;src:url(fonts/hg-600.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:700;font-display:swap;src:url(fonts/hg-700.woff2) format("woff2")}
+</style>
 <style>
 /* Design plan
    Colour: void #000, bone #e9e7e1, ash #8b8a86, graphite #121212, line bone@14%. No accent colour.
@@ -40,8 +48,8 @@ a{color:inherit}img{display:block;max-width:100%}
 <!-- Stage, grain, cursor -->
 <style>
 #stage{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
-#grain{position:fixed;inset:-50%;width:200%;height:200%;z-index:80;pointer-events:none;opacity:.055;animation:gr 1s steps(5) infinite}
-@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-2%)}}
+#grain{position:fixed;inset:-8%;width:116%;height:116%;z-index:80;pointer-events:none;opacity:.055;animation:gr 1s steps(5) infinite;will-change:transform}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-6vw,4vh)}50%{transform:translate(4vw,-6vh)}75%{transform:translate(-4vw,-4vh)}}
 .vig{position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(120% 90% at 50% 45%,transparent 55%,#000 100%)}
 #cur{position:fixed;left:0;top:0;z-index:90;width:10px;height:10px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;translate:-50% -50%;transition:width .4s cubic-bezier(.16,1,.3,1),height .4s cubic-bezier(.16,1,.3,1);display:none;opacity:0}
 #cur.mid{width:40px;height:40px}
@@ -217,7 +225,7 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 .still img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);transition:transform 2.6s cubic-bezier(.16,1,.3,1)}
 .still.in img{transform:scale(1)}
 .still figcaption{margin-top:14px;font-size:15px;color:var(--ash)}
-.tally{text-align:center;margin:clamp(48px,6vw,84px) auto 0;font-size:clamp(19px,1.6vw,22px);max-width:44ch;color:var(--ash)}.tally{display:flex;justify-content:center;gap:clamp(20px,4vw,56px);flex-wrap:wrap}.tally b{color:var(--bone);font:900 1.6em/1 "Big Shoulders Display";margin-right:6px}
+.tally{text-align:center;margin:clamp(48px,6vw,84px) auto 0;font-size:clamp(19px,1.6vw,22px);color:var(--ash)}.tally{display:flex;justify-content:center;gap:clamp(20px,4vw,56px);flex-wrap:wrap}.tally b{color:var(--bone);font:900 1.6em/1 "Big Shoulders Display";margin-right:6px}
 @media(max-width:760px){.lau{grid-template-columns:1fr;max-width:330px;margin:0 auto}}
 @media(max-width:759px){.tally{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;font-size:16px;line-height:1.25}.tally span{display:flex;flex-direction:column;align-items:center;gap:6px}.tally b{margin:0;font-size:2.2em}}
 </style>
@@ -314,8 +322,8 @@ body.ready .pf{opacity:1;transform:none;filter:none}
 </main>
 <div class="toast" id="toast" role="status">Email copied</div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="lib/three.min.js"></script>
+<script src="lib/lenis.min.js"></script>
 <script>
 {
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -591,7 +599,7 @@ function startFilms(){
 const ready=()=>document.body.classList.add('ready');
 const cv=$('#stage');
 if(!window.THREE){cv.style.display='none';ready()}else{
-  const N=MOB?1300:(innerWidth>1700?3800:3200),MAXM=Math.round(N*.55),BASE=MOB?2.2:2.3;
+  const N=MOB?1300:(innerWidth>1700?3800:3200),MAXM=Math.round(N*.55),LOW=(navigator.hardwareConcurrency||8)<=4||(navigator.deviceMemory||8)<=4;let NA=LOW?Math.round(N*.65):N,BASE=MOB?2.2:2.3;
   const R=Math.random,G=()=>(R()+R()+R()-1.5)/1.5;
   let W=innerWidth,H=innerHeight;
   const px=new Float32Array(N),py=new Float32Array(N),vx=new Float32Array(N),vy=new Float32Array(N),hx=new Float32Array(N),hy=new Float32Array(N),
@@ -674,7 +682,7 @@ if(!window.THREE){cv.style.display='none';ready()}else{
   const PRt=Math.min(devicePixelRatio,2),renderer=new THREE.WebGLRenderer({canvas:cv,antialias:false,alpha:true,powerPreference:'high-performance'});renderer.setPixelRatio(PRt);
   const scene=new THREE.Scene(),cam=new THREE.OrthographicCamera(0,W,0,-H,-10,10);
   const pos=new Float32Array(N*3),bA=new Float32Array(N),sA=new Float32Array(N),geo=new THREE.BufferGeometry();
-  geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('aB',new THREE.BufferAttribute(bA,1));geo.setAttribute('aS',new THREE.BufferAttribute(sA,1));
+  geo.setDrawRange(0,NA);geo.setAttribute('position',new THREE.BufferAttribute(pos,3));geo.setAttribute('aB',new THREE.BufferAttribute(bA,1));geo.setAttribute('aS',new THREE.BufferAttribute(sA,1));
   const mat=new THREE.ShaderMaterial({uniforms:{uPR:{value:PRt}},transparent:true,depthWrite:false,depthTest:false,
     vertexShader:`attribute float aB,aS;uniform float uPR;varying float vB;void main(){vB=aB;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);gl_PointSize=aS*uPR;}`,
     fragmentShader:`varying float vB;void main(){vec2 c=gl_PointCoord-.5;float r=length(c);if(r>.5)discard;gl_FragColor=vec4(.914,.906,.882,smoothstep(.5,.22,r)*min(1.,vB));}`});
@@ -709,16 +717,16 @@ if(!window.THREE){cv.style.display='none';ready()}else{
   const MARKS=$$('.mark');
   /* the nearest dots join the shape, each takes a random place in it */
   /* members are drawn from the whole field (current members kept first), so the dust thins evenly instead of leaving a hole */
-  function gather(cx,cy,M){let n=0;for(let i=0;i<N;i++)if(slot[i]>=0&&slotB[i]<0)ord[n++]=i;for(let k=n-1;k>0;k--){const j=(R()*(k+1))|0,v=ord[k];ord[k]=ord[j];ord[j]=v}
-    let m=n;for(let i=0;i<N;i++)if(slot[i]<0&&slotB[i]<0)ord[m++]=i;for(let k=m-1;k>n;k--){const j=n+((R()*(k-n+1))|0),v=ord[k];ord[k]=ord[j];ord[j]=v}M=Math.min(M,m);
+  function gather(cx,cy,M){let n=0;for(let i=0;i<NA;i++)if(slot[i]>=0&&slotB[i]<0)ord[n++]=i;for(let k=n-1;k>0;k--){const j=(R()*(k+1))|0,v=ord[k];ord[k]=ord[j];ord[j]=v}
+    let m=n;for(let i=0;i<NA;i++)if(slot[i]<0&&slotB[i]<0)ord[m++]=i;for(let k=m-1;k>n;k--){const j=n+((R()*(k-n+1))|0),v=ord[k];ord[k]=ord[j];ord[j]=v}M=Math.min(M,m);
     slot.fill(-1);for(let k=0;k<M;k++)perm[k]=k;for(let k=M-1;k>0;k--){const j=(R()*(k+1))|0,v=perm[k];perm[k]=perm[j];perm[j]=v}for(let k=0;k<M;k++)slot[ord[k]]=perm[k]}
   function newForm(spot,name,wait){if(!name)return;let cx,cy,s;
     if(spot.mark){const r=spot.mark.getBoundingClientRect();cx=r.left+r.width/2;cy=r.top+r.height/2;s=r.height}else{cx=spot.cx;cy=spot.cyDoc-scrollY;s=spot.s}
-    const M=Math.min(MAXM,Math.round(N*(name==='orbit'?.42:spot.mark?(MOB?.48:.38):Math.min(.5,.3+s/1600))));gather(cx,cy,M);
+    const M=Math.min(MAXM,Math.round(NA*(name==='orbit'?.42:spot.mark?(MOB?.48:.38):Math.min(.5,.3+s/1600))));gather(cx,cy,M);
     form={name,P:shapePts(name),mark:spot.mark||null,cx:spot.cx||0,cyDoc:spot.cyDoc||0,s,M,t0:performance.now()/1000+(wait||0),sec:secName}}
   /* splash: the shape bursts outward before it re-forms */
-  function splash(cx,cy){for(let i=0;i<N;i++){if(slot[i]<0)continue;let a=px[i]-cx,b=py[i]-cy;const d=Math.hypot(a,b)||1,v=3.5+R()*5;vx[i]+=a/d*v+(R()-.5)*2;vy[i]+=b/d*v+(R()-.5)*2}}
-  const kick=(m)=>{for(let i=0;i<N;i++){if(slot[i]>=0)continue;const a=R()*6.283,v=m*(.4+R());vx[i]+=Math.cos(a)*v;vy[i]+=Math.sin(a)*v}};
+  function splash(cx,cy){for(let i=0;i<NA;i++){if(slot[i]<0)continue;let a=px[i]-cx,b=py[i]-cy;const d=Math.hypot(a,b)||1,v=3.5+R()*5;vx[i]+=a/d*v+(R()-.5)*2;vy[i]+=b/d*v+(R()-.5)*2}}
+  const kick=(m)=>{for(let i=0;i<NA;i++){if(slot[i]>=0)continue;const a=R()*6.283,v=m*(.4+R());vx[i]+=Math.cos(a)*v;vy[i]+=Math.sin(a)*v}};
   /* ---- input ---- */
   let mx=-999,my=-999,mvx=0,mvy=0,mOn=false,mxn=0,myn=0,lsy=scrollY,vel=0,calm=0,wasSettled=false,spin=0,needPick=true;
   addEventListener('pointermove',e=>{const x=e.clientX,y=e.clientY;if(mOn){mvx+=(Math.max(-40,Math.min(40,x-mx))-mvx)*.5;mvy+=(Math.max(-40,Math.min(40,y-my))-mvy)*.5}mx=x;my=y;mxn=x/W-.5;myn=y/H-.5;mOn=e.pointerType==='mouse'||e.buttons>0},{passive:true});
@@ -732,7 +740,11 @@ if(!window.THREE){cv.style.display='none';ready()}else{
 
   /* ---- one light pass per frame ---- */
   let last=performance.now()/1000;
-  (function frame(){requestAnimationFrame(frame);const t=performance.now()/1000,f=Math.min(2.5,(t-last)*60)||1;last=t;
+  /* frames slower than 40fps for 3s (not a steady 30fps battery cap), or >12ms of script per frame, thin the dots */
+  let pa=0,pn=0,pc=0,pw=0,lw=0,p0=performance.now()/1000+3;
+  function perf(dt,t){if(document.hidden||dt>.12){p0=t+1;pa=pn=pc=pw=0;return}if(t<p0||NA<=Math.round(N*.45))return;pa+=dt;pw+=lw;pn++;if(Math.abs(dt-1/30)<.0025)pc++;
+    if(pn>=180){if((pa/pn>1/40&&pc<pn*.8)||pw/pn>.012){NA=Math.round(NA*.72);geo.setDrawRange(0,NA);for(let i=NA;i<N;i++){slot[i]=-1;slotB[i]=-1}form=null;if(orb){slotB.fill(-1);orb=null}p0=t+2}pa=pn=pc=pw=0}}
+  (function frame(){requestAnimationFrame(frame);const t=performance.now()/1000,f=Math.min(2.5,(t-last)*60)||1;perf(t-last,t);last=t;
     let dy=scrollY-lsy;lsy=scrollY;dy=Math.max(-150,Math.min(150,dy));vel+=(Math.abs(dy)-vel)*.3;if(Math.abs(dy)>.5)dir=Math.sign(dy);
     if(needPick){pick();needPick=false}
     if(vel>.6)calm=t;const settled=t-calm>.25;
@@ -753,8 +765,8 @@ if(!window.THREE){cv.style.display='none';ready()}else{
     /* the orbit stands around the word ring while it is on screen */
     let ocx=0,ocy=0,ofs=0,oca=1,osa=0,ocb=1,osb=0;
     if(ringEl){const r=ringEl.getBoundingClientRect(),vis=r.bottom>-60&&r.top<H+60;
-      if(vis&&!orb){let c=0;const pool=[];for(let i=0;i<N;i++)if(slot[i]<0||!form)pool.push(i);for(let k=pool.length-1;k>0;k--){const j=(R()*(k+1))|0,v=pool[k];pool[k]=pool[j];pool[j]=v}
-        for(let k=0;k<pool.length&&c<MB;k++){const i=pool[k];slot[i]=-1;slotB[i]=c++}orb={t0:t}}
+      if(vis&&!orb){let c=0;const pool=[],mb=Math.round(MB*NA/N);for(let i=0;i<NA;i++)if(slot[i]<0||!form)pool.push(i);for(let k=pool.length-1;k>0;k--){const j=(R()*(k+1))|0,v=pool[k];pool[k]=pool[j];pool[j]=v}
+        for(let k=0;k<pool.length&&c<mb;k++){const i=pool[k];slot[i]=-1;slotB[i]=Math.round(c++*N/NA)%MB}orb={t0:t}}
       else if(!vis&&orb){slotB.fill(-1);orb=null}
       if(orb){ocx=r.left+r.width/2;ocy=r.top+r.height/2;ofs=Math.min(240,innerWidth*.32)*1.2;oca=(self.ringAng||0)*Math.PI/180;osb=Math.min(126,r.height*.44)}}
     const F=form,storm=secName==='storm';let fcx=0,fcy=0,fs=0,ca=1,sa=0,cb=1,sb2=0;
@@ -764,7 +776,7 @@ if(!window.THREE){cv.style.display='none';ready()}else{
     const sp=spin+mxn*.5,cs=Math.cos(sp),sn=Math.sin(sp),tb=.12+myn*.3,ct=Math.cos(tb),st=Math.sin(tb),foc=(H/2)/Math.tan(20*Math.PI/180);
     const damp=Math.pow(.88,f),dampM=Math.pow(.9,f),RAD=MOB?80:115,RAD2=RAD*RAD,md=mOn&&!RM,ga=t*.15,gc=Math.cos(ga),gsn=Math.sin(ga),sw=Math.min(vel,30)*.012,hc=Math.cos(t*.09),hs=Math.sin(t*.09),bl=Math.min(1,.07*f),jit=.2+Math.min(vel,30)*.022,jm=.06+Math.min(vel,30)*.004;
     mvx*=.86;mvy*=.86;
-    for(let i=0;i<N;i++){let tx,ty,k,bt,ps=1;const ob=orb&&slotB[i]>=0,m=!ob&&F&&slot[i]>=0;
+    for(let i=0;i<NA;i++){let tx,ty,k,bt,ps=1;const ob=orb&&slotB[i]>=0,m=!ob&&F&&slot[i]>=0;
       if(m){const q=slot[i]*4,P=F.P,x=P[q],y=P[q+1],z=P[q+2],x1=x*ca+z*sa,z1=-x*sa+z*ca,y1=y*cb-z1*sb2,z2=y*sb2+z1*cb,pe=1/(1-z2*.3);
         tx=fcx+x1*fs*.5*pe;ty=fcy-y1*fs*.5*pe;ps=pe;bt=P[q+3];if(F.name==='orbit')bt*=.3+.7*Math.min(1,Math.max(0,.5+z2*.8));const e=Math.min(1,Math.max(0,(t-F.t0-del[i])/.62));k=(.05+kk[i]*.8)*e*e*(3-2*e);py[i]-=dy}
       else if(ob){const q=slotB[i]*4,a=PB[q]+oca,rr=ofs*PB[q+2],x=rr*Math.sin(a),z=rr*Math.cos(a),pe=1100/(1100-z);
@@ -779,7 +791,7 @@ if(!window.THREE){cv.style.display='none';ready()}else{
         const dm=m||ob?dampM:damp;vx[i]=(vx[i]+ax*f)*dm;vy[i]=(vy[i]+ay*f)*dm;if(m||ob){const v2=vx[i]*vx[i]+vy[i]*vy[i];if(v2>900){const c=30/Math.sqrt(v2);vx[i]*=c;vy[i]*=c}
           const ex=tx-px[i],ey=ty-py[i],d=Math.sqrt(ex*ex+ey*ey);if(d>.01){const ux=ex/d,uy=ey/d,vt=vx[i]*ux+vy[i]*uy,lim=.26*d+.3;if(vt>lim){const c=vt-lim;vx[i]-=ux*c;vy[i]-=uy*c}}}px[i]+=vx[i]*f;py[i]+=vy[i]*f}
       bc[i]+=(bt-bc[i])*bl;const j=i*3;pos[j]=px[i];pos[j+1]=-py[i];bA[i]=bc[i];sA[i]=BASE*sz[i]*ps}
-    geo.attributes.position.needsUpdate=true;geo.attributes.aB.needsUpdate=true;geo.attributes.aS.needsUpdate=true;renderer.render(scene,cam)})();
+    geo.attributes.position.needsUpdate=true;geo.attributes.aB.needsUpdate=true;geo.attributes.aS.needsUpdate=true;renderer.render(scene,cam);lw=performance.now()/1000-t})();
 }
 }
 </script>
