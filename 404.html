@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Page not found — Sawant Chandra</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23000'/%3E%3Cg fill='none' stroke='%23e9e7e1' stroke-width='5.5' stroke-linejoin='round' transform='translate(1.2 0)'%3E%3Cpath d='M30 17H19.5Q14 17 14 22.5V26.5Q14 32 19.5 32H24.5Q30 32 30 37.5V41.5Q30 47 24.5 47H14'/%3E%3Cpath d='M50 17H41.5Q36 17 36 22.5V41.5Q36 47 41.5 47H50'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="/portfolio/fonts/bsd-900.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Big Shoulders Display";font-weight:800;font-display:swap;src:url(/portfolio/fonts/bsd-800.woff2) format("woff2")}
+@font-face{font-family:"Big Shoulders Display";font-weight:900;font-display:swap;src:url(/portfolio/fonts/bsd-900.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:400;font-display:swap;src:url(/portfolio/fonts/hg-400.woff2) format("woff2")}
+@font-face{font-family:"Hanken Grotesk";font-weight:500;font-display:swap;src:url(/portfolio/fonts/hg-500.woff2) format("woff2")}
+:root{--void:#000;--bone:#e9e7e1;--ash:#8b8a86;color-scheme:dark}
+html,body{margin:0;height:100%;background:var(--void);color:var(--bone);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow:hidden;-webkit-font-smoothing:antialiased;overscroll-behavior:none}
+#c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#grain{position:fixed;inset:-8%;width:116%;height:116%;z-index:80;pointer-events:none;opacity:.055;animation:gr 1s steps(5) infinite;will-change:transform}
+@keyframes gr{0%{transform:translate(0,0)}25%{transform:translate(-6vw,4vh)}50%{transform:translate(4vw,-6vh)}75%{transform:translate(-4vw,-4vh)}}
+header{position:fixed;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;justify-content:space-between;height:76px;padding-inline:max(4.5vw,20px)}
+header a{color:var(--bone)}
+.lg{font:900 24px/1 "Big Shoulders Display";text-decoration:none;letter-spacing:.02em}
+.ln{text-decoration:none;font-weight:500;font-size:15px;padding:6px 0;background:linear-gradient(currentColor 0 0) 0 100%/100% 1px no-repeat;transition:background-size .5s cubic-bezier(.16,1,.3,1)}
+.ln:hover{background-size:0 1px}
+.cap{position:fixed;left:0;right:0;top:84px;z-index:5;text-align:center;padding:0 20px;pointer-events:none}
+.cap b{display:block;font:800 clamp(24px,2.8vw,38px)/1.05 "Big Shoulders Display";letter-spacing:.01em}
+.cap span{display:block;margin-top:8px;color:var(--ash);font-size:15px}
+.cap button{pointer-events:auto;font:inherit;color:var(--bone);background:none;border:0;padding:0;cursor:pointer;text-decoration:none;background:linear-gradient(currentColor 0 0) 0 100%/100% 1px no-repeat}
+#home{position:fixed;z-index:4;display:none;border-radius:8px}
+#home.on{display:block}
+:focus-visible{outline:1.5px solid var(--bone);outline-offset:5px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(prefers-reduced-motion:reduce){#grain{animation:none}}
+</style>
+</head>
+<body>
+<h1 class="sr">Page not found</h1>
+<header><a class="lg" href="/portfolio/">Sawant Chandra</a><a class="ln" href="/portfolio/">Back home</a></header>
+<p class="cap" aria-live="polite"><b id="cb">This page doesn't exist.</b><span id="cs"></span></p>
+<canvas id="c" aria-hidden="true"></canvas>
+<a id="home" href="/portfolio/" aria-label="Home"></a>
+<div id="grain" aria-hidden="true"></div>
+<script>
+(()=>{
+/* grain, same as the main site */
+{const c=document.createElement('canvas');c.width=c.height=160;const g=c.getContext('2d'),d=g.createImageData(160,160);
+ for(let i=0;i<d.data.length;i+=4){const v=Math.random()*255;d.data[i]=d.data[i+1]=d.data[i+2]=v;d.data[i+3]=255}g.putImageData(d,0,0);document.getElementById('grain').style.background=`url(${c.toDataURL()})`}
+
+const cv=document.getElementById('c'),x=cv.getContext('2d'),cb=document.getElementById('cb'),cs=document.getElementById('cs'),homeA=document.getElementById('home');
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches,FINE=matchMedia('(pointer:fine)').matches;
+const R=Math.random,TAU=Math.PI*2,cl=(v,a,b)=>Math.max(a,Math.min(b,v));
+let W=0,H=0,DPR=1;
+function size(){DPR=Math.min(devicePixelRatio||1,2);W=innerWidth;H=innerHeight;cv.width=Math.round(W*DPR);cv.height=Math.round(H*DPR);x.setTransform(DPR,0,0,DPR,0,0)}
+
+/* text -> dots */
+function textPts(t,fs,cx,cy,step){const c=document.createElement('canvas'),g=c.getContext('2d',{willReadFrequently:true}),f=`900 ${fs}px "Big Shoulders Display",Impact,sans-serif`;
+  g.font=f;const w=Math.ceil(g.measureText(t).width)+8,h=Math.ceil(fs*1.05);c.width=w;c.height=h;g.font=f;g.textBaseline='middle';g.textAlign='center';g.fillStyle='#fff';g.fillText(t,w/2,h/2+fs*.04);
+  const d=g.getImageData(0,0,w,h).data,P=[];let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  for(let y=step/2;y<h;y+=step)for(let xx=step/2;xx<w;xx+=step)if(d[((y|0)*w+(xx|0))*4+3]>140){const px=cx-w/2+xx,py=cy-h/2+y;P.push([px,py]);x0=Math.min(x0,px);x1=Math.max(x1,px);y0=Math.min(y0,py);y1=Math.max(y1,py)}
+  P.box=[x0,y0,x1,y1];return P}
+function fitSize(t,maxW,maxH){x.font=`900 100px "Big Shoulders Display",Impact,sans-serif`;const w=x.measureText(t).width;return Math.min(maxH,maxW/w*100)}
+
+/* drawing */
+function dots(list,r,a){if(!list.length)return;x.fillStyle=`rgba(233,231,225,${a})`;x.beginPath();for(const p of list){x.moveTo(p[0]+r,p[1]);x.arc(p[0],p[1],r,0,TAU)}x.fill()}
+function dot(px,py,r,a){x.fillStyle=`rgba(233,231,225,${a})`;x.beginPath();x.arc(px,py,r,0,TAU);x.fill()}
+let dust=[];function makeDust(){dust=Array.from({length:Math.round(W*H/5200)},()=>[R()*W,R()*H,.3+R()*.9,R()*TAU,.15+Math.pow(R(),1.7)*.45])}
+function drawDust(t){for(const d of dust){const a=d[4]*(.65+.35*Math.sin(t*1.3+d[3]));x.fillStyle=`rgba(233,231,225,${a.toFixed(3)})`;x.fillRect(d[0],d[1],d[2],d[2])}}
+
+/* pointer */
+const P={x:-999,y:-999,on:false,down:false};
+cv.addEventListener('pointermove',e=>{P.x=e.clientX;P.y=e.clientY;P.on=e.pointerType==='mouse'||P.down});
+cv.addEventListener('pointerdown',e=>{P.x=e.clientX;P.y=e.clientY;P.down=true;P.on=true;game&&game.tap&&game.tap(e.clientX,e.clientY)});
+addEventListener('pointerup',e=>{P.down=false;if(e.pointerType!=='mouse')P.on=false});
+document.addEventListener('pointerleave',()=>{if(!P.down)P.on=false});
+const keys={};addEventListener('keydown',e=>{keys[e.key]=true;if((e.key===' '||e.key==='Enter')&&game&&game.tap&&!done){game.tap();e.preventDefault()}});addEventListener('keyup',e=>keys[e.key]=false);
+
+/* the ending: every dot flies into HOME, which is a real link */
+let done=false,homeDots=[],homeBox=null;
+function goHome(from,title){done=true;const fs=fitSize('HOME',Math.min(W*.7,560),H*.3),step=cl(Math.round(fs/22),5,9),T=textPts('HOME',fs,W/2,H*.55,step);
+  homeDots=T.map((p,i)=>{const s=from.length?from[i%from.length]:[R()*W,R()*H];return {x:s[0]+(R()-.5)*6,y:s[1]+(R()-.5)*6,vx:(R()-.5)*240,vy:(R()-.5)*240,tx:p[0],ty:p[1],d:R()*.25}});
+  homeBox=T.box;const pad=18;Object.assign(homeA.style,{left:(T.box[0]-pad)+'px',top:(T.box[1]-pad)+'px',width:(T.box[2]-T.box[0]+pad*2)+'px',height:(T.box[3]-T.box[1]+pad*2)+'px'});homeA.classList.add('on');
+  cb.textContent=title;cs.innerHTML=`${FINE?'Click':'Tap'} Home to go back, or <button type="button" id="again">play another</button>.`;
+  document.getElementById('again').onclick=()=>{start((gi+1)%3,true)}}
+function stepHome(dt,t){const hov=P.on&&homeBox&&P.x>homeBox[0]-18&&P.x<homeBox[2]+18&&P.y>homeBox[1]-18&&P.y<homeBox[3]+18;
+  for(const d of homeDots){if(d.d>0){d.d-=dt;continue}const k=hov?260:120;d.vx+=(d.tx-d.x)*k*dt;d.vy+=(d.ty-d.y)*k*dt;const f=Math.pow(.0009,dt);d.vx*=f;d.vy*=f;d.x+=d.vx*dt;d.y+=d.vy*dt}
+  const r=hov?1.9:1.6;x.fillStyle='rgba(233,231,225,.95)';x.beginPath();for(const d of homeDots){const j=hov?Math.sin(t*20+d.tx)*.6:0;x.moveTo(d.x+j+r,d.y);x.arc(d.x+j,d.y,r,0,TAU)}x.fill()}
+
+/* ---------- 1. Break the 404 ---------- */
+function breakGame(){const fs=fitSize('404',W*.84,H*.5),g=cl(Math.round(fs/40),6,11),T=textPts('404',fs,W/2,H*.47,g),N=T.length;
+  const alive=new Uint8Array(N).fill(1);let left=N,deb=[];
+  const pw=cl(W*.2,110,210),py=H-(FINE?64:96),sp=cl((W+H)/3.6,300,520),r=6;let px=W/2,ball={x:W/2,y:py-r-4,vx:0,vy:0,stuck:true,wait:1.6},won=0;
+  cb.textContent="This page doesn't exist. Break the 404.";cs.textContent=FINE?'Move the mouse to steer. Click to launch.':'Drag to steer. Tap to launch.';
+  const launch=()=>{if(!ball.stuck)return;const a=(R()-.5)*.8;ball.vx=Math.sin(a)*sp;ball.vy=-Math.cos(a)*sp;ball.stuck=false};
+  const burst=(i,f)=>{alive[i]=0;left--;const a=Math.atan2(T[i][1]-ball.y,T[i][0]-ball.x)+(R()-.5)*1.2,v=(80+R()*260)*f;deb.push({x:T[i][0],y:T[i][1],vx:Math.cos(a)*v,vy:Math.sin(a)*v-60,l:1})};
+  return {tap(){launch()},
+    step(dt,t){if(keys.ArrowLeft)px-=700*dt;if(keys.ArrowRight)px+=700*dt;if(P.on)px+=(P.x-px)*Math.min(1,dt*18);px=cl(px,pw/2,W-pw/2);
+      if(ball.stuck){ball.x=px;ball.y=py-r-4;if((ball.wait-=dt)<=0)launch()}
+      else if(!won){const n=Math.ceil(sp*dt/4);for(let s=0;s<n;s++){const h=dt/n;ball.x+=ball.vx*h;ball.y+=ball.vy*h;
+          if(ball.x<r){ball.x=r;ball.vx=Math.abs(ball.vx)}if(ball.x>W-r){ball.x=W-r;ball.vx=-Math.abs(ball.vx)}if(ball.y<r+150){ball.y=r+150;ball.vy=Math.abs(ball.vy)}
+          if(ball.vy>0&&ball.y+r>=py-2&&ball.y+r<=py+10&&Math.abs(ball.x-px)<=pw/2+r){const a=cl((ball.x-px)/(pw/2),-1,1)*1.05;ball.vx=Math.sin(a)*sp;ball.vy=-Math.cos(a)*sp;ball.y=py-2-r}
+          let hx=0,hy=0,hn=0;const hr=r+g*.85;
+          if(ball.x>T.box[0]-hr&&ball.x<T.box[2]+hr&&ball.y>T.box[1]-hr&&ball.y<T.box[3]+hr)for(let i=0;i<N;i++){if(!alive[i])continue;const dx=T[i][0]-ball.x,dy=T[i][1]-ball.y;if(dx*dx+dy*dy<hr*hr){hx+=T[i][0];hy+=T[i][1];hn++}}
+          if(hn){hx/=hn;hy/=hn;const br=g*3.1;for(let i=0;i<N;i++){if(!alive[i])continue;const dx=T[i][0]-hx,dy=T[i][1]-hy;if(dx*dx+dy*dy<br*br)burst(i,1)}
+            let nx=ball.x-hx,ny=ball.y-hy;const l=Math.hypot(nx,ny)||1;nx/=l;ny/=l;const dp=ball.vx*nx+ball.vy*ny;if(dp<0){ball.vx-=2*dp*nx;ball.vy-=2*dp*ny}
+            const a=Math.atan2(ball.vy,ball.vx)+(R()-.5)*.12;ball.vx=Math.cos(a)*sp;ball.vy=Math.sin(a)*sp;if(Math.abs(ball.vy)<sp*.3){ball.vy=Math.sign(ball.vy||-1)*sp*.3;ball.vx=Math.sign(ball.vx)*Math.sqrt(sp*sp-ball.vy*ball.vy)}}}
+        if(ball.y>H+30){ball.stuck=true;ball.wait=.9}
+        if(left<=N*.06){for(let i=0;i<N;i++)if(alive[i])burst(i,1.6);won=t}}
+      if(won&&t-won>.7&&!done){goHome(deb.map(d=>[d.x,d.y]).concat(T),'404, broken.')}
+      for(const d of deb){d.vy+=700*dt;d.vx*=Math.pow(.4,dt);d.x+=d.vx*dt;d.y+=d.vy*dt;d.l-=dt*.75}deb=deb.filter(d=>d.l>0)},
+    draw(t){const L=[];for(let i=0;i<N;i++)if(alive[i])L.push(T[i]);dots(L,g*.3,.95);
+      for(const d of deb)dot(d.x,d.y,g*.26,Math.max(0,d.l)*.9);
+      if(!done){const pd=[];for(let s=-pw/2;s<=pw/2;s+=7)pd.push([px+s,py+3]);dots(pd,1.7,.95);
+        if(!won){dot(ball.x,ball.y,r*2.2,.08);dot(ball.x,ball.y,r,1)}}}}}
+
+/* ---------- 2. Put the 404 back together ---------- */
+function gatherGame(){const fs=fitSize('404',W*.8,H*.48),g=cl(Math.round(fs/28),9,15),T=textPts('404',fs,W/2,H*.5,g),N=T.length;
+  const fill=new Int32Array(N).fill(-1),cell=g*2,grid=new Map(),key=(cx,cy)=>cx*10007+cy;
+  T.forEach((p,i)=>{const k=key(Math.floor(p[0]/cell),Math.floor(p[1]/cell));(grid.get(k)||grid.set(k,[]).get(k)).push(i)});
+  const F=Array.from({length:Math.round(N*1.12)},()=>{let px,py;do{px=R()*W;py=160+R()*(H-175)}while(px>T.box[0]-30&&px<T.box[2]+30&&py>T.box[1]-30&&py<T.box[3]+30&&R()<.85);const a=R()*TAU,v=10+R()*25;return {x:px,y:py,vx:Math.cos(a)*v,vy:Math.sin(a)*v,t:-1}});
+  let filled=0,won=0;const RR=FINE?150:170;
+  cb.textContent="This page doesn't exist. Put the 404 back together.";cs.textContent=FINE?'Your cursor pulls the dots.':'Drag to pull the dots.';
+  return {step(dt,t){const lr=g*1.6;
+      for(const d of F){if(d.t>=0){const p=T[d.t];d.x+=(p[0]-d.x)*Math.min(1,dt*14);d.y+=(p[1]-d.y)*Math.min(1,dt*14);continue}
+        if(P.on&&!won){const dx=P.x-d.x,dy=P.y-d.y,l=Math.hypot(dx,dy);if(l<RR&&l>1){const f=1900*(1-l/RR);d.vx+=dx/l*f*dt;d.vy+=dy/l*f*dt;d.vx+=-dy/l*f*.25*dt;d.vy+=dx/l*f*.25*dt}}
+        const dmp=Math.pow(.12,dt);d.vx*=dmp;d.vy*=dmp;d.vx+=(R()-.5)*40*dt;d.vy+=(R()-.5)*40*dt;d.x+=d.vx*dt;d.y+=d.vy*dt;
+        if(d.x<4||d.x>W-4)d.vx*=-1;if(d.y<150||d.y>H-4)d.vy*=-1;d.x=cl(d.x,4,W-4);d.y=cl(d.y,150,H-4);
+        const cx=Math.floor(d.x/cell),cy=Math.floor(d.y/cell);let best=-1,bd=lr*lr;
+        for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++){const L=grid.get(key(cx+i,cy+j));if(!L)continue;for(const k of L){if(fill[k]>=0)continue;const ex=T[k][0]-d.x,ey=T[k][1]-d.y,e=ex*ex+ey*ey;if(e<bd){bd=e;best=k}}}
+        if(best>=0){fill[best]=1;d.t=best;filled++}}
+      if(!won&&!done){cs.textContent=filled?`${Math.round(filled/N*100)}% back together`:cs.textContent;
+        if(filled>=N*.9){won=t;const free=F.filter(d=>d.t<0);let q=0;for(let k=0;k<N;k++)if(fill[k]<0&&q<free.length){fill[k]=1;free[q++].t=k;filled++}}}
+      if(won&&t-won>1.1&&!done){goHome(F.map(d=>[d.x,d.y]),'404, rebuilt.')}},
+    draw(t){const E=[];for(let k=0;k<N;k++)if(fill[k]<0)E.push(T[k]);dots(E,1.5,.16);
+      const S=[],Fr=[];for(const d of F)(d.t>=0?S:Fr).push([d.x,d.y]);if(!done){dots(S,g*.3,.95);dots(Fr,g*.26,.75)}
+      if(P.on&&!done&&!won){x.strokeStyle='rgba(233,231,225,.1)';x.lineWidth=1;x.beginPath();x.arc(P.x,P.y,RR*(.96+.04*Math.sin(t*4)),0,TAU);x.stroke()}}}}
+
+/* ---------- 3. Catch the bug ---------- */
+function bugGame(){const fs=fitSize('404',W*.8,H*.48),g=cl(Math.round(fs/40),7,12),T=textPts('404',fs,W/2,H*.5,g),s=cl(Math.min(W,H)/600,.95,1.45);
+  const body=[];for(let i=0;i<34;i++){const a=R()*TAU,rr=Math.sqrt(R());body.push([Math.cos(a)*rr*14*s,Math.sin(a)*rr*9*s])}for(let i=0;i<10;i++){const a=R()*TAU,rr=Math.sqrt(R());body.push([15*s+Math.cos(a)*rr*6*s,Math.sin(a)*rr*5*s])}
+  const b={x:W*(R()<.5?.2:.8),y:H*.7,vx:0,vy:0,a:0,rest:0,next:3+R()*2,ph:0};let t0=null,won=0,deb=[];
+  const vmax=(FINE?430:330)*s,cruise=120*s,catchR=(FINE?24:34)*s;
+  cb.textContent="This page doesn't exist. Catch the bug that broke it.";const hint=FINE?'Chase it with your cursor.':'Chase it with your finger.';cs.textContent=hint;
+  const caught=(px,py)=>Math.hypot(px-b.x,py-b.y)<catchR;
+  const win=t=>{won=t;const tt=(t-t0).toFixed(1);for(const p of body){const ca=Math.cos(b.a),sa=Math.sin(b.a),qx=b.x+p[0]*ca-p[1]*sa,qy=b.y+p[0]*sa+p[1]*ca,a=Math.atan2(qy-b.y,qx-b.x),v=120+R()*320;deb.push({x:qx,y:qy,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1})}
+    setTimeout(()=>goHome(deb.map(d=>[d.x,d.y]),`Caught in ${tt} s.`),650)};
+  let tNow=0;
+  return {tap(px,py){if(!won&&px!=null&&t0!=null&&Math.hypot(px-b.x,py-b.y)<catchR*1.5)win(tNow)},
+    step(dt,t){tNow=t;if(t0==null)t0=t;
+      if(!won){let ax=(R()-.5)*600*s,ay=(R()-.5)*600*s,tgt=cruise;
+        if(P.on){const dx=b.x-P.x,dy=b.y-P.y,l=Math.hypot(dx,dy)||1;if(l<240*s){ax+=dx/l*2600*s;ay+=dy/l*2600*s;tgt=vmax}}
+        const m=60*s;if(b.x<m)ax+=1800*s;if(b.x>W-m)ax-=1800*s;if(b.y<150+m)ay+=1800*s;if(b.y>H-m)ay-=1800*s;
+        if((b.next-=dt)<=0){b.rest=.55+R()*.35;b.next=3.2+R()*2.4}
+        if(b.rest>0){b.rest-=dt;ax*=.05;ay*=.05;tgt=0}
+        b.vx+=ax*dt;b.vy+=ay*dt;const v=Math.hypot(b.vx,b.vy)||1,nv=v+(tgt-v)*Math.min(1,dt*3);b.vx*=nv/v;b.vy*=nv/v;
+        b.x=cl(b.x+b.vx*dt,8,W-8);b.y=cl(b.y+b.vy*dt,150,H-8);if(nv>8)b.a=Math.atan2(b.vy,b.vx);b.ph+=dt*(4+nv/18);
+        if(!done)cs.textContent=`${hint} ${(t-t0).toFixed(1)} s`;
+        if(P.on&&caught(P.x,P.y))win(t)}
+      for(const d of deb){d.vx*=Math.pow(.2,dt);d.vy*=Math.pow(.2,dt);d.x+=d.vx*dt;d.y+=d.vy*dt;d.l-=dt*.6}},
+    draw(t){if(!done)dots(T,g*.26,.12*(won?Math.max(0,1-(t-won)*2):1));
+      if(!won){const ca=Math.cos(b.a),sa=Math.sin(b.a),L=[];
+        for(const p of body)L.push([b.x+p[0]*ca-p[1]*sa,b.y+p[0]*sa+p[1]*ca]);
+        for(let k=0;k<6;k++){const side=k<3?-1:1,i=k%3,off=(i-1)*8*s,sw=Math.sin(b.ph+i*2.1+(side>0?Math.PI:0))*4*s;
+          for(let q=1;q<=2;q++){const lx=off+sw*q*.6,ly=side*(9+q*5)*s;L.push([b.x+lx*ca-ly*sa,b.y+lx*sa+ly*ca])}}
+        for(const side of[-1,1])for(let q=1;q<=3;q++){const lx=(19+q*4)*s,ly=side*(2+q*2.6)*s;L.push([b.x+lx*ca-ly*sa,b.y+lx*sa+ly*ca])}
+        dots(L,1.7*s,.95)}
+      for(const d of deb)dot(d.x,d.y,1.7*s,Math.max(0,d.l)*.9)}}}
+
+/* ---------- run: a different game on each visit ---------- */
+const GAMES=[breakGame,gatherGame,bugGame];let gi=0,game=null;
+try{const q=new URLSearchParams(location.search).get('g');gi=q!=null?(+q%3):(+(localStorage.getItem('sc404')||0))%3;localStorage.setItem('sc404',(gi+1)%3)}catch(e){gi=Math.floor(R()*3)}
+function start(i,next){gi=i;done=false;homeDots=[];homeBox=null;homeA.classList.remove('on');if(next){try{localStorage.setItem('sc404',(i+1)%3)}catch(e){}}game=GAMES[gi]()}
+function still(){const fs=fitSize('404',W*.8,H*.48),g=cl(Math.round(fs/40),6,11),T=textPts('404',fs,W/2,H*.5,g);x.clearRect(0,0,W,H);drawDust(0);dots(T,g*.3,.9);
+  cb.textContent="This page doesn't exist.";cs.innerHTML='<a class="ln" href="/portfolio/" style="pointer-events:auto">Go back home</a>'}
+let last=0,lw=0;
+function boot(){size();makeDust();lw=W;
+  if(RM){still();addEventListener('resize',()=>{size();makeDust();still()});return}
+  start(gi);
+  addEventListener('resize',()=>{const w=innerWidth;size();makeDust();if(Math.abs(w-lw)>40){lw=w;start(gi)}else if(done&&homeDots.length){/* keep the ending */}});
+  requestAnimationFrame(function fr(n){requestAnimationFrame(fr);const t=n/1000,dt=Math.min(.033,last?t-last:.016);last=t;
+    x.clearRect(0,0,W,H);drawDust(t);game.step(dt,t);game.draw(t);if(done)stepHome(dt,t)})}
+const ff=document.fonts&&document.fonts.load?Promise.race([document.fonts.load('900 100px "Big Shoulders Display"'),new Promise(r=>setTimeout(r,1500))]):Promise.resolve();
+ff.then(boot,boot);
+})();
+</script>
+<script data-goatcounter="https://sawantchandra.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
