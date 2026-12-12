@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Animated Wave Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:141414&height=190&section=header&text=Sawant%20Chandra&fontSize=54&fontColor=e9e7e1&animation=fadeIn&fontAlignY=36&desc=Software%20Designer%20%26%20Builder%20%E2%80%A2%20CEO%20%40%20Northern%20Blades&descAlignY=58&descSize=16" width="100%" alt="Sawant Chandra" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:141414&height=190&section=header&text=Sawant%20Chandra&fontSize=54&fontColor=e9e7e1&animation=fadeIn&fontAlignY=36&desc=Project%20Designer%20%26%20Builder%20%E2%80%A2%20Building%20Northern%20Blades&descAlignY=58&descSize=16" width="100%" alt="Sawant Chandra" />
 
 <!-- Animated Typing Bio -->
 <a href="https://scrocxx.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1100&color=E9E7E1&center=true&vCenter=true&multiline=false&width=760&height=44&lines=Second-year+B.Tech+IT+student+%40+MAIT%2C+New+Delhi;CEO+%40+Northern+Blades+%E2%80%94+designing+%26+shipping+software;3%C3%97+Hackathon+Winner+%C2%B7+10%2B+Finalist+Finishes;AI%2C+Computer+Vision%2C+Real-Time+Systems+%26+Full-Stack;Open+to+freelance+%26+internships+%E2%80%94+let%27s+cook+something" alt="Animated Bio" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1100&color=E9E7E1&center=true&vCenter=true&multiline=false&width=760&height=44&lines=Second-year+B.Tech+IT+student+%40+MAIT%2C+New+Delhi;Building+Northern+Blades+%E2%80%94+designing+%26+shipping+software;3%C3%97+Hackathon+Winner+%C2%B7+10%2B+Finalist+Finishes;AI%2C+Computer+Vision%2C+Real-Time+Systems+%26+Full-Stack;Open+to+freelance+%26+internships+%E2%80%94+let%27s+cook+something" alt="Animated Bio" />
 </a>
 
 <br/>
@@ -31,7 +31,7 @@
 const sawant = {
   location: "New Delhi, India",
   studying: "B.Tech IT — MAIT (2nd Year)",
-  building: "Northern Blades (CEO)",
+  building: "Northern Blades",
   focus:    ["Product Design", "AI / Computer Vision", "Full-Stack", "Real-Time & On-Device Systems"],
   record:   "15+ hackathons · 3 wins · 10+ finalist finishes",
   status:   "Open to freelance & internships",
