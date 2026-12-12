@@ -41,7 +41,7 @@ I learn by building. I design software and ship it end-to-end — from full-stac
 
 - **Winner — India Innovates 2026** · Urban Solutions, Ministry Round at Bharat Mandapam
 - **Winner — Zero Day Apocalypse 2026** · 1st Place, Team Northern Blades
-- **Winner — Vibe with Singularity Vibeathon 2026** · 2nd of 350+ teams
+- **Winner — Vibe with Singularity Vibeathon 2026** · 1st Runner-Up (2nd of 350+ teams)
 
 ---
 
