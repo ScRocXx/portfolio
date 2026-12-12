@@ -5,7 +5,7 @@
 
 <!-- Animated Typing Bio -->
 <a href="https://scrocxx.github.io/portfolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1100&color=E9E7E1&center=true&vCenter=true&multiline=false&width=760&height=44&lines=Second-year+B.Tech+IT+student+%40+MAIT%2C+New+Delhi;Building+Northern+Blades+%E2%80%94+designing+%26+shipping+software;3%C3%97+Hackathon+Winner+%C2%B7+10%2B+Finalist+Finishes;AI%2C+Computer+Vision%2C+Real-Time+Systems+%26+Full-Stack;Open+to+freelance+%26+internships+%E2%80%94+let%27s+cook+something" alt="Animated Bio" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=1100&color=E9E7E1&center=true&vCenter=true&multiline=false&width=760&height=44&lines=Second-year+B.Tech+IT+student+%40+MAIT%2C+New+Delhi;Building+Northern+Blades+%E2%80%94+designing+%26+shipping+software;3%C3%97+Hackathon+Winner+%C2%B7+10%2B+Finalist+Finishes;Full-stack+web+apps%2C+AI+automations+%26+product+builds" alt="Animated Bio" />
 </a>
 
 <br/>
@@ -13,13 +13,9 @@
 <!-- Social & Portfolio Links -->
 <a href="https://scrocxx.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-scrocxx.github.io-000000?style=for-the-badge&logo=googlechrome&logoColor=e9e7e1&labelColor=121212" alt="Portfolio" /></a>
 <a href="https://northernblades.tech/"><img src="https://img.shields.io/badge/Northern_Blades-northernblades.tech-000000?style=for-the-badge&logo=vercel&logoColor=e9e7e1&labelColor=121212" alt="Northern Blades" /></a>
-<a href="https://www.linkedin.com/in/sawant-chandra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=e9e7e1&labelColor=121212" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/sawant-chandra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&labelColor=121212" alt="LinkedIn" /></a>
 <a href="mailto:sawantchandra2410@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-000000?style=for-the-badge&logo=gmail&logoColor=e9e7e1&labelColor=121212" alt="Email" /></a>
 <a href="https://scrocxx.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-000000?style=for-the-badge&logo=readthedocs&logoColor=e9e7e1&labelColor=121212" alt="Resume" /></a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=ScRocXx&color=121212&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
 
 </div>
 
@@ -32,13 +28,12 @@ const sawant = {
   location: "New Delhi, India",
   studying: "B.Tech IT — MAIT (2nd Year)",
   building: "Northern Blades",
-  focus:    ["Product Design", "AI / Computer Vision", "Full-Stack", "Real-Time & On-Device Systems"],
+  focus:    ["Full-Stack Web Apps", "AI Automations", "Product Design", "Mobile & Real-Time Systems"],
   record:   "15+ hackathons · 3 wins · 10+ finalist finishes",
-  status:   "Open to freelance & internships",
 };
 ```
 
-I learn by building. I design software and ship it end-to-end — from on-device AI and computer vision pipelines to real-time dashboards, mobile apps, and web tools.
+I learn by building. I design software and ship it end-to-end — from full-stack web apps and AI automations to mobile tools and real-time dashboards.
 
 ---
 
