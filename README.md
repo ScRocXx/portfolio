@@ -13,7 +13,7 @@
 <!-- Social & Portfolio Links -->
 <a href="https://scrocxx.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-scrocxx.github.io-000000?style=for-the-badge&logo=googlechrome&logoColor=e9e7e1&labelColor=121212" alt="Portfolio" /></a>
 <a href="https://northernblades.tech/"><img src="https://img.shields.io/badge/Northern_Blades-northernblades.tech-000000?style=for-the-badge&logo=vercel&logoColor=e9e7e1&labelColor=121212" alt="Northern Blades" /></a>
-<a href="https://linkedin.com/in/sawant-chandra-610198376"><img src="https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=e9e7e1&labelColor=121212" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/sawant-chandra/"><img src="https://img.shields.io/badge/LinkedIn-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=e9e7e1&labelColor=121212" alt="LinkedIn" /></a>
 <a href="mailto:sawantchandra2410@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-000000?style=for-the-badge&logo=gmail&logoColor=e9e7e1&labelColor=121212" alt="Email" /></a>
 <a href="https://scrocxx.github.io/portfolio/resume.pdf"><img src="https://img.shields.io/badge/R%C3%A9sum%C3%A9-PDF-000000?style=for-the-badge&logo=readthedocs&logoColor=e9e7e1&labelColor=121212" alt="Resume" /></a>
 
